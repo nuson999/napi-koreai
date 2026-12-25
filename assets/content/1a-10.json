@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "1a-10",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "지난 주말",
+  "titleHu": "A múlt hétvége",
+  "goalHu": "A lecke végén el tudod mesélni, mit csináltál a hétvégén, hol jártál, és milyen volt az idő.",
+  "vocab": [
+    {"id": "1a10-w01", "ko": "어제", "hu": "tegnap", "pos": "időhatározó"},
+    {"id": "1a10-w02", "ko": "지난주", "hu": "múlt hét", "pos": "főnév"},
+    {"id": "1a10-w03", "ko": "작년", "hu": "tavaly; a tavalyi év", "pos": "főnév"},
+    {"id": "1a10-w04", "ko": "여행", "hu": "utazás", "pos": "főnév", "noteHu": "여행하다 = utazni."},
+    {"id": "1a10-w05", "ko": "산", "hu": "hegy", "pos": "főnév"},
+    {"id": "1a10-w06", "ko": "강", "hu": "folyó", "pos": "főnév"},
+    {"id": "1a10-w07", "ko": "날씨", "hu": "időjárás", "pos": "főnév"},
+    {"id": "1a10-w08", "ko": "비", "hu": "eső", "pos": "főnév", "noteHu": "비가 와요 = esik az eső."},
+    {"id": "1a10-w09", "ko": "눈", "hu": "hó", "pos": "főnév", "noteHu": "눈이 와요 = esik a hó. Ugyanígy hangzik a „szem” koreai megfelelője is."},
+    {"id": "1a10-w10", "ko": "덥다", "hu": "meleg, forró (idő)", "pos": "melléknév", "noteHu": "Udvarias alakja: 더워요. A ㅂ itt 우 lesz."},
+    {"id": "1a10-w11", "ko": "춥다", "hu": "hideg (idő)", "pos": "melléknév", "noteHu": "Udvarias alakja: 추워요. A ㅂ itt 우 lesz."},
+    {"id": "1a10-w12", "ko": "따뜻하다", "hu": "kellemesen meleg", "pos": "melléknév", "noteHu": "Udvarias alakja: 따뜻해요."},
+    {"id": "1a10-w13", "ko": "기차", "hu": "vonat", "pos": "főnév"},
+    {"id": "1a10-w14", "ko": "비행기", "hu": "repülőgép", "pos": "főnév"},
+    {"id": "1a10-w15", "ko": "자동차", "hu": "autó", "pos": "főnév", "noteHu": "Beszédben gyakran csak 차."},
+    {"id": "1a10-w16", "ko": "타다", "hu": "felszállni, utazni (valamivel)", "pos": "ige", "noteHu": "Udvarias alakja: 타요. A jármű tárgyragot kap: 기차를 타요."},
+    {"id": "1a10-w17", "ko": "찍다", "hu": "fényképezni; filmre venni", "pos": "ige", "noteHu": "Udvarias alakja: 찍어요. 사진을 찍어요 = fényképez."},
+    {"id": "1a10-w18", "ko": "걷다", "hu": "gyalogolni, sétálni", "pos": "ige", "noteHu": "Udvarias alakja: 걸어요. A ㄷ itt ㄹ-re változik."},
+    {"id": "1a10-w19", "ko": "산책", "hu": "séta", "pos": "főnév", "noteHu": "산책하다 = sétálni."},
+    {"id": "1a10-w20", "ko": "쇼핑", "hu": "vásárlás, vásárolgatás", "pos": "főnév", "noteHu": "쇼핑하다 = vásárolgatni."},
+    {"id": "1a10-w21", "ko": "청소", "hu": "takarítás", "pos": "főnév", "noteHu": "청소하다 = takarítani."},
+    {"id": "1a10-w22", "ko": "빨래", "hu": "mosás; mosnivaló", "pos": "főnév", "noteHu": "빨래하다 = ruhát mosni.", "extra": true},
+    {"id": "1a10-w23", "ko": "노래", "hu": "dal, ének", "pos": "főnév", "noteHu": "노래하다 = énekelni."},
+    {"id": "1a10-w24", "ko": "수영", "hu": "úszás", "pos": "főnév", "noteHu": "수영하다 = úszni."},
+    {"id": "1a10-w25", "ko": "피곤하다", "hu": "fáradt", "pos": "melléknév", "noteHu": "Udvarias alakja: 피곤해요."},
+    {"id": "1a10-w26", "ko": "아프다", "hu": "beteg; fáj", "pos": "melléknév", "noteHu": "Udvarias alakja: 아파요."},
+    {"id": "1a10-w27", "ko": "정말", "hu": "igazán, tényleg", "pos": "határozószó"},
+    {"id": "1a10-w28", "ko": "하지만", "hu": "de, azonban", "pos": "kötőszó", "noteHu": "A mondat elején áll."},
+    {"id": "1a10-w29", "ko": "혼자", "hu": "egyedül", "pos": "határozószó"},
+    {"id": "1a10-w30", "ko": "많이", "hu": "sokat; nagyon", "pos": "határozószó"}
+  ],
+  "grammar": [
+    {
+      "id": "1a10-g1",
+      "titleKo": "-았어요 / -었어요",
+      "titleHu": "Múlt idő",
+      "bodyHu": [
+        "Induljunk ki a jelen idejű -요 alakból: vedd le a 요 végződést, tegyél az utolsó szótag alá ㅆ betűt, és folytasd így: 어요. 가요 → 갔어요, 마셔요 → 마셨어요, 해요 → 했어요.",
+        "Ha a tő mássalhangzóra végződik, jól látszik a szabály: 읽어요 → 읽었어요, 작아요 → 작았어요.",
+        "Főnév után mássalhangzónál 이었어요, magánhangzónál 였어요 áll: 학생이었어요, 가수였어요."
+      ],
+      "compareHu": "A magyar múlt idő jele a -t vagy -tt, és utána még személyrag is jön: „olvastam”, „olvastál”. A koreaiban az 읽었어요 mindenkire jó. Az „olvastam” és az „elolvastam” közti különbséget sem jelöli igekötő.",
+      "table": [
+        {"whenHu": "ㅏ vagy ㅗ után", "form": "았어요", "example": "가다 → 갔어요, 보다 → 봤어요"},
+        {"whenHu": "más magánhangzó után", "form": "었어요", "example": "먹다 → 먹었어요, 마시다 → 마셨어요"},
+        {"whenHu": "하다", "form": "했어요", "example": "청소하다 → 청소했어요"}
+      ],
+      "examples": [
+        {"id": "1a10-g1-e1", "ko": "어제 뭐 했어요?", "hu": "Mit csináltál tegnap?"},
+        {"id": "1a10-g1-e2", "ko": "저는 어제 산에 갔어요.", "hu": "Tegnap elmentem a hegyekbe."},
+        {"id": "1a10-g1-e3", "ko": "날씨가 정말 좋았어요.", "hu": "Igazán jó idő volt."}
+      ]
+    },
+    {
+      "id": "1a10-g2",
+      "titleKo": "에서",
+      "titleHu": "Ahol csinálsz valamit, és ahonnan jössz",
+      "bodyHu": [
+        "Ha valaki egy helyen csinál valamit, a hely után 에서 áll: 공원에서 산책해요 = a parkban sétál.",
+        "Ha csak ott van, vagy odamegy, marad az 에: 공원에 있어요, 공원에 가요.",
+        "Az 에서 azt is jelöli, honnan jön valaki: 부다페스트에서 왔어요 = Budapestről jöttem."
+      ],
+      "compareHu": "A magyarban ugyanaz a rag áll itt: „a parkban van”, „a parkban sétál”. A koreai megkülönbözteti a kettőt. Segít, ha felteszed a kérdést: csinál ott valamit? Ha igen: 에서.",
+      "table": [
+        {"whenHu": "ott van", "form": "에 있어요", "example": "공원에 있어요"},
+        {"whenHu": "ott csinál valamit", "form": "에서", "example": "공원에서 산책해요"},
+        {"whenHu": "onnan jön", "form": "에서 와요", "example": "헝가리에서 와요"}
+      ],
+      "examples": [
+        {"id": "1a10-g2-e1", "ko": "공원에서 산책했어요.", "hu": "A parkban sétáltam."},
+        {"id": "1a10-g2-e2", "ko": "집에서 영화를 봤어요.", "hu": "Otthon filmet néztem."},
+        {"id": "1a10-g2-e3", "ko": "저는 헝가리에서 왔어요.", "hu": "Magyarországról jöttem."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a10-d1",
+    "titleHu": "Milyen volt a hétvégéd?",
+    "settingHu": "Hétfő van. Anna és Minjun a hétvégéről mesélnek egymásnak.",
+    "lines": [
+      {"id": "1a10-d1-l1", "speaker": "민준", "ko": "안나 씨, 주말에 뭐 했어요?", "hu": "Mit csináltál a hétvégén, Anna?"},
+      {"id": "1a10-d1-l2", "speaker": "안나", "ko": "친구하고 부산에 갔어요.", "hu": "Egy barátommal Puszanba utaztunk."},
+      {"id": "1a10-d1-l3", "speaker": "민준", "ko": "와, 기차를 탔어요?", "hu": "Hű, vonattal mentetek?"},
+      {"id": "1a10-d1-l4", "speaker": "안나", "ko": "네. 바다에서 사진을 많이 찍었어요.", "hu": "Igen. Sokat fényképeztünk a tengernél."},
+      {"id": "1a10-d1-l5", "speaker": "민준", "ko": "날씨는 어땠어요?", "hu": "És milyen volt az idő?"},
+      {"id": "1a10-d1-l6", "speaker": "안나", "ko": "토요일은 따뜻했어요. 하지만 일요일에는 비가 왔어요.", "hu": "Szombaton kellemes meleg volt. Vasárnap viszont esett az eső."},
+      {"id": "1a10-d1-l7", "speaker": "민준", "ko": "저는 집에서 청소했어요. 그리고 많이 잤어요.", "hu": "Én otthon takarítottam. Aztán sokat aludtam."},
+      {"id": "1a10-d1-l8", "speaker": "안나", "ko": "피곤했어요?", "hu": "Fáradt voltál?"},
+      {"id": "1a10-d1-l9", "speaker": "민준", "ko": "네. 하지만 지금은 괜찮아요.", "hu": "Igen. De most már jól vagyok."}
+    ],
+    "notesHu": [
+      "부산 = Puszan, Korea második legnagyobb városa, a tengerparton.",
+      "비가 왔어요 = esett az eső. A koreaiban az eső és a hó „jön”: 비가 와요, 눈이 와요.",
+      "일요일에는 = vasárnap viszont. Az 에 után álló 는 itt szembeállít.",
+      "어땠어요? = milyen volt? Az 어때요? múlt ideje.",
+      "A ㅂ-re végződő melléknevek múlt ideje: 추워요 → 추웠어요, 더워요 → 더웠어요."
+    ]
+  },
+  "exercises": [
+    {"id": "1a10-x01", "type": "listen", "audio": "1a10-w07", "promptKo": "날씨", "answer": "időjárás", "options": ["időjárás", "utazás", "hegy", "eső"]},
+    {"id": "1a10-x02", "type": "listen", "audio": "1a10-w13", "promptKo": "기차", "answer": "vonat", "options": ["vonat", "repülőgép", "autó", "séta"]},
+    {"id": "1a10-x03", "type": "cloze", "before": "저는 어제 책을 읽", "after": ".", "answer": "었어요", "options": ["었어요", "았어요"], "hu": "Tegnap könyvet olvastam.", "whyHu": "Az 읽 magánhangzója ㅣ, ezért 었어요."},
+    {"id": "1a10-x04", "type": "cloze", "before": "어제 영화를 ", "after": ".", "answer": "봤어요", "options": ["봤어요", "봐요", "볼까요"], "hu": "Tegnap filmet néztem.", "whyHu": "Az 어제 múlt időt kér: 봐요 → 봤어요."},
+    {"id": "1a10-x05", "type": "cloze", "before": "공원", "after": " 산책했어요.", "answer": "에서", "options": ["에서", "에"], "hu": "A parkban sétáltam.", "whyHu": "A séta cselekvés, ezért a hely után 에서 áll."},
+    {"id": "1a10-x06", "type": "cloze", "before": "민준 씨는 지금 집", "after": " 있어요.", "answer": "에", "options": ["에", "에서"], "hu": "Minjun most otthon van.", "whyHu": "Az 있어요 előtt 에 áll."},
+    {"id": "1a10-x07", "type": "order", "tokens": ["안나 씨,", "주말에", "뭐", "했어요?"], "hu": "Mit csináltál a hétvégén, Anna?", "audio": "1a10-d1-l1"},
+    {"id": "1a10-x08", "type": "order", "tokens": ["저는", "헝가리에서", "왔어요."], "hu": "Magyarországról jöttem.", "audio": "1a10-g2-e3"},
+    {"id": "1a10-x09", "type": "listen", "audio": "1a10-g1-e1", "promptKo": "어제 뭐 했어요?", "answer": "Mit csináltál tegnap?", "options": ["Mit csináltál tegnap?", "Mit csinálsz ma?", "Hová mentél tegnap?", "Mit ettél tegnap?"]},
+    {"id": "1a10-x10", "type": "listen", "audio": "1a10-g2-e2", "promptKo": "집에서 영화를 봤어요.", "answer": "Otthon filmet néztem.", "options": ["Otthon filmet néztem.", "Moziban filmet néztem.", "Otthon zenét hallgattam.", "Otthon filmet nézek."]}
+  ]
+}

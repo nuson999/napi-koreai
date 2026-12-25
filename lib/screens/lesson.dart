@@ -337,16 +337,21 @@ class _Grammar extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(
-                        children: [
-                          Expanded(
-                            child: Text(
+                      // Side by side; a long form drops below its label.
+                      SizedBox(
+                        width: double.infinity,
+                        child: Wrap(
+                          alignment: WrapAlignment.spaceBetween,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          spacing: 12,
+                          children: [
+                            Text(
                               r.when,
                               style: text.bodyMedium?.copyWith(color: C.muted),
                             ),
-                          ),
-                          Ko(r.form, size: 22, color: C.jade),
-                        ],
+                            Ko(r.form, size: 22, color: C.jade),
+                          ],
+                        ),
                       ),
                       const SizedBox(height: 4),
                       Ko(r.example, size: 18, weight: FontWeight.w500),

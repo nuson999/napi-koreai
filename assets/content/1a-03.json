@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "1a-03",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "장소",
+  "titleHu": "Helyek",
+  "goalHu": "A lecke végén meg tudod kérdezni, hol van valami, és el tudod mondani, hová mész.",
+  "vocab": [
+    {"id": "1a03-w01", "ko": "여기", "hu": "itt, ez a hely", "pos": "névmás", "noteHu": "Hozzám közel, mint az 이거."},
+    {"id": "1a03-w02", "ko": "거기", "hu": "ott (nálad)", "pos": "névmás", "noteHu": "A beszélgetőtársadnál lévő hely, vagy olyan, amelyről már beszéltetek."},
+    {"id": "1a03-w03", "ko": "저기", "hu": "amott, ott (mindkettőnktől távol)", "pos": "névmás", "noteHu": "Mindkettőnktől távol, mint a 저거."},
+    {"id": "1a03-w04", "ko": "어디", "hu": "hol? / hová?", "pos": "kérdőszó"},
+    {"id": "1a03-w05", "ko": "집", "hu": "ház, otthon", "pos": "főnév"},
+    {"id": "1a03-w06", "ko": "학교", "hu": "iskola", "pos": "főnév"},
+    {"id": "1a03-w07", "ko": "대학교", "hu": "egyetem", "pos": "főnév"},
+    {"id": "1a03-w08", "ko": "회사", "hu": "cég, munkahely", "pos": "főnév"},
+    {"id": "1a03-w09", "ko": "은행", "hu": "bank", "pos": "főnév"},
+    {"id": "1a03-w10", "ko": "병원", "hu": "kórház, rendelő", "pos": "főnév", "noteHu": "Kisebb orvosi rendelőre is mondják."},
+    {"id": "1a03-w11", "ko": "우체국", "hu": "posta", "pos": "főnév"},
+    {"id": "1a03-w12", "ko": "도서관", "hu": "könyvtár", "pos": "főnév"},
+    {"id": "1a03-w13", "ko": "식당", "hu": "étterem", "pos": "főnév"},
+    {"id": "1a03-w14", "ko": "시장", "hu": "piac", "pos": "főnév"},
+    {"id": "1a03-w15", "ko": "가게", "hu": "bolt, üzlet", "pos": "főnév"},
+    {"id": "1a03-w16", "ko": "공원", "hu": "park", "pos": "főnév"},
+    {"id": "1a03-w17", "ko": "극장", "hu": "mozi, színház", "pos": "főnév"},
+    {"id": "1a03-w18", "ko": "호텔", "hu": "szálloda", "pos": "főnév"},
+    {"id": "1a03-w19", "ko": "공항", "hu": "repülőtér", "pos": "főnév"},
+    {"id": "1a03-w20", "ko": "역", "hu": "állomás", "pos": "főnév", "noteHu": "Vasút- és metróállomás is lehet."},
+    {"id": "1a03-w21", "ko": "화장실", "hu": "mosdó, vécé", "pos": "főnév"},
+    {"id": "1a03-w22", "ko": "위", "hu": "valaminek a teteje; rajta, fölötte", "pos": "helyszó", "noteHu": "책상 위에 = az asztalon."},
+    {"id": "1a03-w23", "ko": "아래", "hu": "valaminek az alja; alatta", "pos": "helyszó", "noteHu": "책상 아래에 = az asztal alatt."},
+    {"id": "1a03-w24", "ko": "앞", "hu": "valaminek az eleje; előtte", "pos": "helyszó", "noteHu": "집 앞에 = a ház előtt."},
+    {"id": "1a03-w25", "ko": "뒤", "hu": "valaminek a hátulja; mögötte", "pos": "helyszó", "noteHu": "집 뒤에 = a ház mögött."},
+    {"id": "1a03-w26", "ko": "옆", "hu": "valaminek az oldala; mellette", "pos": "helyszó", "noteHu": "은행 옆에 = a bank mellett."},
+    {"id": "1a03-w27", "ko": "안", "hu": "valaminek a belseje; benne", "pos": "helyszó", "noteHu": "가방 안에 = a táskában."},
+    {"id": "1a03-w28", "ko": "밖", "hu": "valaminek a külseje; kívül", "pos": "helyszó", "noteHu": "집 밖에 = a házon kívül."},
+    {"id": "1a03-w29", "ko": "가다", "hu": "menni", "pos": "ige", "noteHu": "Udvarias alakja: 가요."},
+    {"id": "1a03-w30", "ko": "오다", "hu": "jönni", "pos": "ige", "noteHu": "Udvarias alakja: 와요."}
+  ],
+  "grammar": [
+    {
+      "id": "1a03-g1",
+      "titleKo": "에 있어요",
+      "titleHu": "Hol van?",
+      "bodyHu": [
+        "A hely után 에 áll, és ezt követi az 있어요: 집에 있어요 = otthon van.",
+        "Ha pontosabb akarsz lenni, tegyél a főnév és az 에 közé egy helyszót: 책상 위에 = az asztalon, 역 앞에 = az állomás előtt."
+      ],
+      "compareHu": "A sorrend ugyanaz, mint a magyar névutóknál: „a bank mellett” = 은행 옆에. A -ban, -on, -nál ragok helyett a koreaiban sokszor elég az 에.",
+      "table": [
+        {"whenHu": "hely", "form": "에", "example": "학교 → 학교에 있어요"},
+        {"whenHu": "hely és helyszó", "form": "옆에", "example": "은행 → 은행 옆에 있어요"}
+      ],
+      "examples": [
+        {"id": "1a03-g1-e1", "ko": "화장실이 어디에 있어요?", "hu": "Hol van a mosdó?"},
+        {"id": "1a03-g1-e2", "ko": "은행은 역 앞에 있어요.", "hu": "A bank az állomás előtt van."},
+        {"id": "1a03-g1-e3", "ko": "열쇠가 가방 안에 있어요.", "hu": "A kulcs a táskában van."}
+      ]
+    },
+    {
+      "id": "1a03-g2",
+      "titleKo": "에 가요 · 에 와요",
+      "titleHu": "Hová mész?",
+      "bodyHu": [
+        "Ugyanaz az 에 azt is jelöli, ahová valaki megy vagy jön. A 가요 azt jelenti: „megy”, a 와요 azt: „jön”.",
+        "Az ige alakja nem függ a személytől: a 가요 lehet „megyek”, „mész” és „megy” is."
+      ],
+      "compareHu": "A magyarban a „hol?” és a „hová?” kérdésre más-más rag felel: „iskolában”, „iskolába”. A koreaiban mindkettő 학교에, és az ige mutatja meg, melyikről van szó.",
+      "table": [
+        {"whenHu": "ott van", "form": "에 있어요", "example": "집에 있어요 = otthon van"},
+        {"whenHu": "odamegy", "form": "에 가요", "example": "집에 가요 = hazamegy"},
+        {"whenHu": "odajön", "form": "에 와요", "example": "집에 와요 = hazajön"}
+      ],
+      "examples": [
+        {"id": "1a03-g2-e1", "ko": "어디에 가요?", "hu": "Hová mész?"},
+        {"id": "1a03-g2-e2", "ko": "저는 도서관에 가요.", "hu": "A könyvtárba megyek."},
+        {"id": "1a03-g2-e3", "ko": "민준 씨가 여기에 와요.", "hu": "Minjun idejön."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a03-d1",
+    "titleHu": "Hol van a posta?",
+    "settingHu": "Anna a postát keresi, és az utcán összefut Minjunnal.",
+    "lines": [
+      {"id": "1a03-d1-l1", "speaker": "민준", "ko": "안나 씨, 어디에 가요?", "hu": "Hová mész, Anna?"},
+      {"id": "1a03-d1-l2", "speaker": "안나", "ko": "우체국에 가요. 우체국이 어디에 있어요?", "hu": "A postára. Hol van a posta?"},
+      {"id": "1a03-d1-l3", "speaker": "민준", "ko": "저기 은행이 있어요.", "hu": "Ott van egy bank."},
+      {"id": "1a03-d1-l4", "speaker": "안나", "ko": "네.", "hu": "Aha, látom."},
+      {"id": "1a03-d1-l5", "speaker": "민준", "ko": "우체국은 은행 옆에 있어요.", "hu": "A posta a bank mellett van."},
+      {"id": "1a03-d1-l6", "speaker": "안나", "ko": "감사합니다. 민준 씨는 어디에 가요?", "hu": "Köszönöm. És te hová mész?"},
+      {"id": "1a03-d1-l7", "speaker": "민준", "ko": "저는 회사에 가요.", "hu": "A munkahelyemre megyek."},
+      {"id": "1a03-d1-l8", "speaker": "안나", "ko": "회사가 어디에 있어요?", "hu": "Hol van a munkahelyed?"},
+      {"id": "1a03-d1-l9", "speaker": "민준", "ko": "역 뒤에 있어요.", "hu": "Az állomás mögött van."}
+    ],
+    "notesHu": [
+      "Beszédben az 에 gyakran elmarad az 어디, a 여기, a 거기 és a 저기 után: 어디 가요? 저기 은행이 있어요.",
+      "A 여기, 거기, 저기 ugyanúgy oszlik meg, mint az 이거, 그거, 저거: nálam, nálad, amott.",
+      "Anna először ezt mondja: 우체국이, Minjun már ezt: 우체국은. Ami új a beszélgetésben, az gyakran 이 vagy 가 ragot kap, amiről már szó volt, az 은 vagy 는 ragot."
+    ]
+  },
+  "exercises": [
+    {"id": "1a03-x01", "type": "listen", "audio": "1a03-w10", "promptKo": "병원", "answer": "kórház, rendelő", "options": ["kórház, rendelő", "bank", "iskola", "repülőtér"]},
+    {"id": "1a03-x02", "type": "listen", "audio": "1a03-w12", "promptKo": "도서관", "answer": "könyvtár", "options": ["könyvtár", "étterem", "park", "posta"]},
+    {"id": "1a03-x03", "type": "cloze", "before": "가방이 책상 ", "after": "에 있어요.", "answer": "위", "options": ["위", "아래", "옆"], "hu": "A táska az asztalon van.", "whyHu": "위 = rajta, 아래 = alatta, 옆 = mellette."},
+    {"id": "1a03-x04", "type": "cloze", "before": "화장실이 어디", "after": " 있어요?", "answer": "에", "options": ["에", "가", "는"], "hu": "Hol van a mosdó?", "whyHu": "A hely után 에 áll."},
+    {"id": "1a03-x05", "type": "cloze", "before": "저는 집에 ", "after": ".", "answer": "가요", "options": ["가요", "있어요"], "hu": "Hazamegyek.", "whyHu": "A 집에 가요 mozgást jelent, a 집에 있어요 azt, hogy valaki otthon van."},
+    {"id": "1a03-x06", "type": "cloze", "before": "은행 ", "after": "에 공원이 있어요.", "answer": "앞", "options": ["앞", "뒤", "안"], "hu": "A bank előtt park van.", "whyHu": "앞 = előtte, 뒤 = mögötte, 안 = benne."},
+    {"id": "1a03-x07", "type": "order", "tokens": ["은행은", "역", "앞에", "있어요."], "hu": "A bank az állomás előtt van.", "audio": "1a03-g1-e2"},
+    {"id": "1a03-x08", "type": "order", "tokens": ["저는", "도서관에", "가요."], "hu": "A könyvtárba megyek.", "audio": "1a03-g2-e2"},
+    {"id": "1a03-x09", "type": "listen", "audio": "1a03-g2-e1", "promptKo": "어디에 가요?", "answer": "Hová mész?", "options": ["Hová mész?", "Hol vagy?", "Mi ez?", "Mi a neved?"]},
+    {"id": "1a03-x10", "type": "listen", "audio": "1a03-d1-l9", "promptKo": "역 뒤에 있어요.", "answer": "Az állomás mögött van.", "options": ["Az állomás mögött van.", "Az állomás előtt van.", "Az állomás mellett van.", "Az állomásra megy."]}
+  ]
+}

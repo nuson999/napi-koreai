@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "1a-05",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "숫자와 연락처",
+  "titleHu": "Számok és elérhetőségek",
+  "goalHu": "A lecke végén tudsz számolni, meg tudod adni a telefonszámodat, és meg tudod mondani, hány éves vagy.",
+  "vocab": [
+    {"id": "1a05-w01", "ko": "일", "hu": "egy (kínai eredetű)", "pos": "számnév", "noteHu": "A kínai eredetű számokat telefonszámban, dátumban és árban használjuk."},
+    {"id": "1a05-w02", "ko": "이", "hu": "kettő (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w03", "ko": "삼", "hu": "három (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w04", "ko": "사", "hu": "négy (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w05", "ko": "오", "hu": "öt (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w06", "ko": "육", "hu": "hat (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w07", "ko": "칠", "hu": "hét (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w08", "ko": "팔", "hu": "nyolc (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w09", "ko": "구", "hu": "kilenc (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w10", "ko": "십", "hu": "tíz (kínai eredetű)", "pos": "számnév"},
+    {"id": "1a05-w11", "ko": "공", "hu": "nulla (telefonszámban)", "pos": "számnév", "noteHu": "Matematikában és hőmérsékletnél inkább 영."},
+    {"id": "1a05-w12", "ko": "하나", "hu": "egy (koreai)", "pos": "számnév", "noteHu": "A koreai számokkal tárgyakat, embereket és életkort számolunk. Számlálószó előtt: 한."},
+    {"id": "1a05-w13", "ko": "둘", "hu": "kettő (koreai)", "pos": "számnév", "noteHu": "Számlálószó előtt: 두."},
+    {"id": "1a05-w14", "ko": "셋", "hu": "három (koreai)", "pos": "számnév", "noteHu": "Számlálószó előtt: 세."},
+    {"id": "1a05-w15", "ko": "넷", "hu": "négy (koreai)", "pos": "számnév", "noteHu": "Számlálószó előtt: 네."},
+    {"id": "1a05-w16", "ko": "다섯", "hu": "öt (koreai)", "pos": "számnév"},
+    {"id": "1a05-w17", "ko": "여섯", "hu": "hat (koreai)", "pos": "számnév"},
+    {"id": "1a05-w18", "ko": "일곱", "hu": "hét (koreai)", "pos": "számnév"},
+    {"id": "1a05-w19", "ko": "여덟", "hu": "nyolc (koreai)", "pos": "számnév"},
+    {"id": "1a05-w20", "ko": "아홉", "hu": "kilenc (koreai)", "pos": "számnév"},
+    {"id": "1a05-w21", "ko": "열", "hu": "tíz (koreai)", "pos": "számnév"},
+    {"id": "1a05-w22", "ko": "숫자", "hu": "szám, számjegy", "pos": "főnév", "extra": true},
+    {"id": "1a05-w23", "ko": "전화", "hu": "telefon; telefonhívás", "pos": "főnév"},
+    {"id": "1a05-w24", "ko": "전화번호", "hu": "telefonszám", "pos": "főnév"},
+    {"id": "1a05-w25", "ko": "이메일", "hu": "e-mail", "pos": "főnév", "extra": true},
+    {"id": "1a05-w26", "ko": "주소", "hu": "cím (lakcím, e-mail-cím)", "pos": "főnév"},
+    {"id": "1a05-w27", "ko": "나이", "hu": "életkor", "pos": "főnév"},
+    {"id": "1a05-w28", "ko": "몇", "hu": "hány?", "pos": "kérdőszó", "noteHu": "Általában számlálószó előtt áll: 몇 살, 몇 번."},
+    {"id": "1a05-w29", "ko": "번", "hu": "-szor, -szer, -ször; -as, -es szám", "pos": "számlálószó", "noteHu": "한 번 = egyszer, 일 번 = 1-es szám."},
+    {"id": "1a05-w30", "ko": "살", "hu": "… éves", "pos": "számlálószó", "noteHu": "Csak koreai számmal: 다섯 살 = ötéves."}
+  ],
+  "grammar": [
+    {
+      "id": "1a05-g1",
+      "titleKo": "일, 이, 삼 …",
+      "titleHu": "Kínai eredetű számok",
+      "bodyHu": [
+        "A koreaiban két számsor él egymás mellett. A kínai eredetűt telefonszámban, dátumban, árban és a perceknél használjuk.",
+        "Tíz fölött egyszerűen egymás után mondjuk a részeket: 십일 = tíz-egy, 이십 = kettő-tíz.",
+        "Dátumnál a szám után 월 (hónap) és 일 (nap) áll: 오월 십오일 = május 15. Két hónap neve rövidül: 유월 = június, 시월 = október."
+      ],
+      "compareHu": "A dátum sorrendje ugyanaz, mint a magyarban: év, hónap, nap. A húsznak és a harmincnak viszont nincs külön neve: „kettő-tíz”, „három-tíz”.",
+      "table": [
+        {"whenHu": "11", "form": "십일", "example": "십 + 일"},
+        {"whenHu": "20", "form": "이십", "example": "이 + 십"},
+        {"whenHu": "35", "form": "삼십오", "example": "삼 + 십 + 오"}
+      ],
+      "examples": [
+        {"id": "1a05-g1-e1", "ko": "전화번호가 몇 번이에요?", "hu": "Mi a telefonszámod?"},
+        {"id": "1a05-g1-e2", "ko": "저는 십이 번이에요.", "hu": "Én a tizenkettes vagyok."},
+        {"id": "1a05-g1-e3", "ko": "오늘은 오월 십오일이에요.", "hu": "Ma május 15-e van."}
+      ]
+    },
+    {
+      "id": "1a05-g2",
+      "titleKo": "하나, 둘, 셋 …",
+      "titleHu": "Koreai számok",
+      "bodyHu": [
+        "Az eredeti koreai számokkal azt mondjuk meg, hány darab, hány ember, hány alkalom, vagy hány éves valaki.",
+        "A szám után számlálószó áll, például 살 (éves) vagy 번 (-szor). Az első négy szám és a húsz ilyenkor rövidebb.",
+        "Tíz fölött: 열하나 = 11, 스물 = 20, 스물둘 = 22. Számlálószó előtt itt is rövidül a vége: 스물두 살."
+      ],
+      "compareHu": "Ismerős jelenség: a magyarban is „kettő”, de „két könyv”. A koreaiban ugyanez az első négy számmal és a hússzal történik.",
+      "table": [
+        {"whenHu": "1, 2, 3, 4 számlálószó előtt", "form": "한, 두, 세, 네", "example": "셋 → 세 번"},
+        {"whenHu": "5-től 10-ig", "form": "nem változik", "example": "다섯 → 다섯 살"},
+        {"whenHu": "20 számlálószó előtt", "form": "스무", "example": "스물 → 스무 살"}
+      ],
+      "examples": [
+        {"id": "1a05-g2-e1", "ko": "몇 살이에요?", "hu": "Hány éves vagy?"},
+        {"id": "1a05-g2-e2", "ko": "저는 스물두 살이에요.", "hu": "Huszonkét éves vagyok."},
+        {"id": "1a05-g2-e3", "ko": "저는 매일 두 번 운동해요.", "hu": "Mindennap kétszer sportolok."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a05-d1",
+    "titleHu": "Telefonszámcsere",
+    "settingHu": "Anna és Minjun elérhetőséget cserélnek, hogy máskor is találkozhassanak.",
+    "lines": [
+      {"id": "1a05-d1-l1", "speaker": "민준", "ko": "안나 씨, 전화번호가 몇 번이에요?", "hu": "Mi a telefonszámod, Anna?"},
+      {"id": "1a05-d1-l2", "speaker": "안나", "ko": "오오오, 일이삼사예요.", "hu": "555-1234."},
+      {"id": "1a05-d1-l3", "speaker": "민준", "ko": "오오오, 일이삼사. 맞아요?", "hu": "555-1234. Így van?"},
+      {"id": "1a05-d1-l4", "speaker": "안나", "ko": "네, 맞아요. 민준 씨는 이메일이 있어요?", "hu": "Igen, így van. Neked van e-mail-címed?"},
+      {"id": "1a05-d1-l5", "speaker": "민준", "ko": "네, 여기 있어요.", "hu": "Igen, tessék."},
+      {"id": "1a05-d1-l6", "speaker": "안나", "ko": "감사합니다. 민준 씨는 몇 살이에요?", "hu": "Köszönöm. Hány éves vagy, Minjun?"},
+      {"id": "1a05-d1-l7", "speaker": "민준", "ko": "저는 스물여덟 살이에요. 안나 씨는요?", "hu": "Huszonnyolc éves vagyok. És te?"},
+      {"id": "1a05-d1-l8", "speaker": "안나", "ko": "저는 스물두 살이에요.", "hu": "Én huszonkettő."}
+    ],
+    "notesHu": [
+      "맞아요 = így van, helyes. Kérdésként: 맞아요? = így van?",
+      "여기 있어요 = tessék, itt van. Akkor mondjuk, amikor átadunk valamit.",
+      "A telefonszám számjegyeit egyenként mondjuk ki. A koreai mobilszámok így kezdődnek: 공일공 (010). A párbeszédben szereplő szám kitalált.",
+      "A 몇 살이에요? kérdést korodbelieknek vagy gyerekeknek tedd fel. Más felnőttektől udvariasabb így kérdezni: 나이가 어떻게 되세요? Idős embertől pedig így: 연세가 어떻게 되세요?"
+    ]
+  },
+  "exercises": [
+    {"id": "1a05-x01", "type": "listen", "audio": "1a05-w16", "promptKo": "다섯", "answer": "öt (koreai)", "options": ["öt (koreai)", "hat (koreai)", "négy (koreai)", "nyolc (koreai)"]},
+    {"id": "1a05-x02", "type": "listen", "audio": "1a05-w24", "promptKo": "전화번호", "answer": "telefonszám", "options": ["telefonszám", "cím (lakcím, e-mail-cím)", "életkor", "e-mail"]},
+    {"id": "1a05-x03", "type": "cloze", "before": "저는 스물두 ", "after": "이에요.", "answer": "살", "options": ["살", "번"], "hu": "Huszonkét éves vagyok.", "whyHu": "Az életkort a 살 szóval számoljuk."},
+    {"id": "1a05-x04", "type": "cloze", "before": "저는 매일 ", "after": " 번 운동해요.", "answer": "세", "options": ["세", "셋", "삼"], "hu": "Mindennap háromszor sportolok.", "whyHu": "Alkalmakat koreai számmal számolunk. A 셋 számlálószó előtt 세."},
+    {"id": "1a05-x05", "type": "cloze", "before": "오늘은 오월 ", "after": "일이에요.", "answer": "십", "options": ["십", "열"], "hu": "Ma május 10-e van.", "whyHu": "A dátumban kínai eredetű szám áll: 십."},
+    {"id": "1a05-x06", "type": "cloze", "before": "12 = ", "after": "", "answer": "십이", "options": ["십이", "이십", "이십이"], "hu": "tizenkettő (kínai eredetű)", "whyHu": "Először a tíz, aztán a kettő: 십 + 이."},
+    {"id": "1a05-x07", "type": "order", "tokens": ["전화번호가", "몇", "번이에요?"], "hu": "Mi a telefonszámod?", "audio": "1a05-g1-e1"},
+    {"id": "1a05-x08", "type": "order", "tokens": ["저는", "스물두", "살이에요."], "hu": "Huszonkét éves vagyok.", "audio": "1a05-g2-e2"},
+    {"id": "1a05-x09", "type": "listen", "audio": "1a05-g2-e1", "promptKo": "몇 살이에요?", "answer": "Hány éves vagy?", "options": ["Hány éves vagy?", "Mi a telefonszámod?", "Mi a neved?", "Hol vagy?"]},
+    {"id": "1a05-x10", "type": "listen", "audio": "1a05-d1-l7", "promptKo": "저는 스물여덟 살이에요. 안나 씨는요?", "answer": "Huszonnyolc éves vagyok. És te?", "options": ["Huszonnyolc éves vagyok. És te?", "Tizennyolc éves vagyok. És te?", "Huszonkét éves vagyok. És te?", "Huszonhét éves vagyok. És te?"]}
+  ]
+}

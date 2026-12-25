@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "1a-04",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "하루",
+  "titleHu": "Egy nap",
+  "goalHu": "A lecke végén el tudod mesélni, mit csinálsz egy átlagos napon.",
+  "vocab": [
+    {"id": "1a04-w01", "ko": "아침", "hu": "reggel; reggeli", "pos": "főnév", "noteHu": "A napszakot és az étkezést is jelenti."},
+    {"id": "1a04-w02", "ko": "점심", "hu": "ebéd; ebédidő", "pos": "főnév"},
+    {"id": "1a04-w03", "ko": "저녁", "hu": "este; vacsora", "pos": "főnév", "noteHu": "A napszakot és az étkezést is jelenti."},
+    {"id": "1a04-w04", "ko": "밤", "hu": "éjszaka, késő este", "pos": "főnév"},
+    {"id": "1a04-w05", "ko": "오늘", "hu": "ma", "pos": "időhatározó"},
+    {"id": "1a04-w06", "ko": "내일", "hu": "holnap", "pos": "időhatározó"},
+    {"id": "1a04-w07", "ko": "매일", "hu": "mindennap", "pos": "időhatározó"},
+    {"id": "1a04-w08", "ko": "보통", "hu": "általában", "pos": "határozószó"},
+    {"id": "1a04-w09", "ko": "그리고", "hu": "és, aztán", "pos": "kötőszó", "noteHu": "Mondatokat köt össze, és a mondat elején áll."},
+    {"id": "1a04-w10", "ko": "공부", "hu": "tanulás", "pos": "főnév", "noteHu": "공부하다 = tanulni."},
+    {"id": "1a04-w11", "ko": "숙제", "hu": "házi feladat", "pos": "főnév"},
+    {"id": "1a04-w12", "ko": "운동", "hu": "sport, testmozgás", "pos": "főnév", "noteHu": "운동하다 = sportolni."},
+    {"id": "1a04-w13", "ko": "음악", "hu": "zene", "pos": "főnév"},
+    {"id": "1a04-w14", "ko": "영화", "hu": "film", "pos": "főnév"},
+    {"id": "1a04-w15", "ko": "신문", "hu": "újság", "pos": "főnév"},
+    {"id": "1a04-w16", "ko": "요리", "hu": "főzés; étel", "pos": "főnév", "noteHu": "요리하다 = főzni."},
+    {"id": "1a04-w17", "ko": "하다", "hu": "csinálni", "pos": "ige", "noteHu": "Udvarias alakja: 해요."},
+    {"id": "1a04-w18", "ko": "일하다", "hu": "dolgozni", "pos": "ige", "noteHu": "Udvarias alakja: 일해요."},
+    {"id": "1a04-w19", "ko": "일어나다", "hu": "felkelni", "pos": "ige", "noteHu": "Udvarias alakja: 일어나요."},
+    {"id": "1a04-w20", "ko": "자다", "hu": "aludni", "pos": "ige", "noteHu": "Udvarias alakja: 자요."},
+    {"id": "1a04-w21", "ko": "먹다", "hu": "enni", "pos": "ige", "noteHu": "Udvarias alakja: 먹어요."},
+    {"id": "1a04-w22", "ko": "마시다", "hu": "inni", "pos": "ige", "noteHu": "Udvarias alakja: 마셔요."},
+    {"id": "1a04-w23", "ko": "보다", "hu": "nézni, látni", "pos": "ige", "noteHu": "Udvarias alakja: 봐요."},
+    {"id": "1a04-w24", "ko": "읽다", "hu": "olvasni", "pos": "ige", "noteHu": "Udvarias alakja: 읽어요."},
+    {"id": "1a04-w25", "ko": "듣다", "hu": "hallgatni, hallani", "pos": "ige", "noteHu": "Udvarias alakja: 들어요. A ㄷ itt ㄹ-re változik."},
+    {"id": "1a04-w26", "ko": "쓰다", "hu": "írni", "pos": "ige", "noteHu": "Udvarias alakja: 써요."},
+    {"id": "1a04-w27", "ko": "만나다", "hu": "találkozni", "pos": "ige", "noteHu": "Udvarias alakja: 만나요."},
+    {"id": "1a04-w28", "ko": "배우다", "hu": "tanulni, megtanulni (új dolgot, készséget)", "pos": "ige", "noteHu": "Udvarias alakja: 배워요. Új dolgot vagy készséget tanulsz, gyakran valakitől."},
+    {"id": "1a04-w29", "ko": "쉬다", "hu": "pihenni", "pos": "ige", "noteHu": "Udvarias alakja: 쉬어요."},
+    {"id": "1a04-w30", "ko": "좋아하다", "hu": "szeretni, kedvelni", "pos": "ige", "noteHu": "Udvarias alakja: 좋아해요."}
+  ],
+  "grammar": [
+    {
+      "id": "1a04-g1",
+      "titleKo": "-아요 / -어요",
+      "titleHu": "Jelen idő: mit csinál?",
+      "bodyHu": [
+        "A szótári alak -다 végű. Vedd le a -다 végződést, és megkapod az igetövet: 먹다 → 먹.",
+        "Ha a tő utolsó magánhangzója ㅏ vagy ㅗ, a végződés 아요, más magánhangzó után 어요. A 하다 alakja 해요.",
+        "A találkozó magánhangzók gyakran összeolvadnak: 가 + 아요 = 가요, 보 + 아요 = 봐요, 마시 + 어요 = 마셔요.",
+        "Ez az alak a közeli jövőre is jó: 내일 쉬어요 = holnap pihenek."
+      ],
+      "compareHu": "A magyarban is a tő magánhangzója dönt: „ház-ban”, de „kéz-ben”. Az elv a koreaiban hasonló, csak a párok mások. Könnyebbség, hogy nincs személyrag: a 먹어요 lehet „eszem”, „eszel” és „eszik” is.",
+      "table": [
+        {"whenHu": "ㅏ vagy ㅗ után", "form": "아요", "example": "자다 → 자요, 보다 → 봐요"},
+        {"whenHu": "más magánhangzó után", "form": "어요", "example": "먹다 → 먹어요, 마시다 → 마셔요"},
+        {"whenHu": "하다", "form": "해요", "example": "운동하다 → 운동해요"}
+      ],
+      "examples": [
+        {"id": "1a04-g1-e1", "ko": "오늘 뭐 해요?", "hu": "Mit csinálsz ma?"},
+        {"id": "1a04-g1-e2", "ko": "저는 매일 운동해요.", "hu": "Mindennap sportolok."},
+        {"id": "1a04-g1-e3", "ko": "저는 내일 쉬어요.", "hu": "Holnap pihenek."}
+      ]
+    },
+    {
+      "id": "1a04-g2",
+      "titleKo": "을 / 를",
+      "titleHu": "A tárgy jelölése",
+      "bodyHu": [
+        "Az 을 vagy 를 azt jelöli, amire a cselekvés irányul. Beszédben gyakran elmarad.",
+        "A főnévből és a 하다 igéből álló igéket kétféleképpen is mondhatjuk: az 운동해요 és az 운동을 해요 ugyanazt jelenti. A 좋아하다 nem ilyen, azt nem lehet szétválasztani."
+      ],
+      "compareHu": "Ez a magyar -t rag párja: 책을 읽어요 = könyvet olvas. Néha azonban eltér a két nyelv: a magyarban „valakivel” találkozunk, a koreaiban ez is tárgy: 친구를 만나요. Az „olvasok” és az „olvasom” közti különbség viszont a koreaiban nem létezik.",
+      "table": [
+        {"whenHu": "mássalhangzó után", "form": "을", "example": "책 → 책을"},
+        {"whenHu": "magánhangzó után", "form": "를", "example": "영화 → 영화를"}
+      ],
+      "examples": [
+        {"id": "1a04-g2-e1", "ko": "저는 책을 읽어요.", "hu": "Könyvet olvasok."},
+        {"id": "1a04-g2-e2", "ko": "안나 씨는 영화를 좋아해요.", "hu": "Anna szereti a filmeket."},
+        {"id": "1a04-g2-e3", "ko": "오늘 친구를 만나요.", "hu": "Ma egy barátommal találkozom."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a04-d1",
+    "titleHu": "Mit csinálsz esténként?",
+    "settingHu": "Anna és Minjun a mindennapjaikról beszélgetnek.",
+    "lines": [
+      {"id": "1a04-d1-l1", "speaker": "민준", "ko": "안나 씨는 보통 저녁에 뭐 해요?", "hu": "Mit csinálsz általában este, Anna?"},
+      {"id": "1a04-d1-l2", "speaker": "안나", "ko": "저는 한국어를 공부해요.", "hu": "Koreaiul tanulok."},
+      {"id": "1a04-d1-l3", "speaker": "민준", "ko": "매일 공부해요?", "hu": "Mindennap tanulsz?"},
+      {"id": "1a04-d1-l4", "speaker": "안나", "ko": "네, 매일 해요. 그리고 음악을 들어요.", "hu": "Igen, mindennap. És zenét hallgatok."},
+      {"id": "1a04-d1-l5", "speaker": "안나", "ko": "민준 씨는 저녁에 뭐 해요?", "hu": "És te mit csinálsz este?"},
+      {"id": "1a04-d1-l6", "speaker": "민준", "ko": "저는 운동을 해요. 그리고 텔레비전을 봐요.", "hu": "Sportolok. Aztán tévét nézek."},
+      {"id": "1a04-d1-l7", "speaker": "안나", "ko": "내일도 운동해요?", "hu": "Holnap is sportolsz?"},
+      {"id": "1a04-d1-l8", "speaker": "민준", "ko": "아니요, 내일은 쉬어요. 친구를 만나요.", "hu": "Nem, holnap pihenek. Egy barátommal találkozom."}
+    ],
+    "notesHu": [
+      "저녁에 = este. Az 에 nemcsak helyet, hanem időt is jelöl. Az 오늘, a 내일 és a 매일 után viszont nem áll 에.",
+      "내일도 = holnap is. A 도 azt jelenti: „is”, és az 은/는, 이/가, 을/를 helyére lép.",
+      "내일은 = holnap viszont. A 는 vagy 은 itt szembeállít: ma igen, holnap nem.",
+      "A 듣다 rendhagyó: 들어요. A 쓰다 tövéből kiesik az ㅡ: 써요."
+    ]
+  },
+  "exercises": [
+    {"id": "1a04-x01", "type": "listen", "audio": "1a04-w01", "promptKo": "아침", "answer": "reggel; reggeli", "options": ["reggel; reggeli", "este; vacsora", "éjszaka", "ma"]},
+    {"id": "1a04-x02", "type": "listen", "audio": "1a04-w11", "promptKo": "숙제", "answer": "házi feladat", "options": ["házi feladat", "újság", "film", "zene"]},
+    {"id": "1a04-x03", "type": "cloze", "before": "저는 책", "after": " 읽어요.", "answer": "을", "options": ["을", "를"], "hu": "Könyvet olvasok.", "whyHu": "A 책 mássalhangzóra végződik, ezért 을."},
+    {"id": "1a04-x04", "type": "cloze", "before": "저는 영화", "after": " 봐요.", "answer": "를", "options": ["를", "을"], "hu": "Filmet nézek.", "whyHu": "A 영화 magánhangzóra végződik, ezért 를."},
+    {"id": "1a04-x05", "type": "cloze", "before": "저는 아침에 신문을 읽", "after": ".", "answer": "어요", "options": ["어요", "아요"], "hu": "Reggel újságot olvasok.", "whyHu": "Az 읽 magánhangzója ㅣ, nem ㅏ vagy ㅗ, ezért 어요."},
+    {"id": "1a04-x06", "type": "cloze", "before": "저는 매일 텔레비전을 ", "after": ".", "answer": "봐요", "options": ["봐요", "자요", "마셔요"], "hu": "Mindennap tévét nézek.", "whyHu": "보다 = nézni. A 보 és az 아요 összeolvad: 봐요."},
+    {"id": "1a04-x07", "type": "order", "tokens": ["안나 씨는", "영화를", "좋아해요."], "hu": "Anna szereti a filmeket.", "audio": "1a04-g2-e2"},
+    {"id": "1a04-x08", "type": "order", "tokens": ["저녁에", "뭐", "해요?"], "hu": "Mit csinálsz este?"},
+    {"id": "1a04-x09", "type": "listen", "audio": "1a04-g1-e1", "promptKo": "오늘 뭐 해요?", "answer": "Mit csinálsz ma?", "options": ["Mit csinálsz ma?", "Hová mész ma?", "Mit eszel ma?", "Mit csinálsz holnap?"]},
+    {"id": "1a04-x10", "type": "listen", "audio": "1a04-g1-e3", "promptKo": "저는 내일 쉬어요.", "answer": "Holnap pihenek.", "options": ["Holnap pihenek.", "Ma pihenek.", "Holnap dolgozom.", "Mindennap pihenek."]}
+  ]
+}

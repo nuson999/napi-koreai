@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "1a-09",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "약속과 시간",
+  "titleHu": "Találkozó és időpont",
+  "goalHu": "A lecke végén meg tudod mondani, hány óra van, és meg tudsz beszélni egy találkozót.",
+  "vocab": [
+    {"id": "1a09-w01", "ko": "약속", "hu": "találkozó; ígéret", "pos": "főnév", "noteHu": "약속이 있어요 = programom van."},
+    {"id": "1a09-w02", "ko": "시간", "hu": "idő; óra (időtartam)", "pos": "főnév", "noteHu": "두 시간 = két órán át."},
+    {"id": "1a09-w03", "ko": "시", "hu": "óra (időpont)", "pos": "számlálószó", "noteHu": "두 시 = két óra. Koreai számmal áll."},
+    {"id": "1a09-w04", "ko": "분", "hu": "perc", "pos": "számlálószó", "noteHu": "십 분 = tíz perc. Kínai eredetű számmal áll."},
+    {"id": "1a09-w05", "ko": "반", "hu": "fél", "pos": "főnév", "noteHu": "두 시 반 = fél három!"},
+    {"id": "1a09-w06", "ko": "오전", "hu": "délelőtt", "pos": "főnév"},
+    {"id": "1a09-w07", "ko": "오후", "hu": "délután", "pos": "főnév"},
+    {"id": "1a09-w08", "ko": "지금", "hu": "most", "pos": "időhatározó"},
+    {"id": "1a09-w09", "ko": "언제", "hu": "mikor?", "pos": "kérdőszó"},
+    {"id": "1a09-w10", "ko": "요일", "hu": "a hét napja", "pos": "főnév", "noteHu": "무슨 요일이에요? = Milyen nap van?"},
+    {"id": "1a09-w11", "ko": "월요일", "hu": "hétfő", "pos": "főnév"},
+    {"id": "1a09-w12", "ko": "화요일", "hu": "kedd", "pos": "főnév"},
+    {"id": "1a09-w13", "ko": "수요일", "hu": "szerda", "pos": "főnév"},
+    {"id": "1a09-w14", "ko": "목요일", "hu": "csütörtök", "pos": "főnév"},
+    {"id": "1a09-w15", "ko": "금요일", "hu": "péntek", "pos": "főnév"},
+    {"id": "1a09-w16", "ko": "토요일", "hu": "szombat", "pos": "főnév"},
+    {"id": "1a09-w17", "ko": "일요일", "hu": "vasárnap", "pos": "főnév"},
+    {"id": "1a09-w18", "ko": "주말", "hu": "hétvége", "pos": "főnév"},
+    {"id": "1a09-w19", "ko": "다음", "hu": "következő", "pos": "főnév", "noteHu": "다음 주 = jövő hét."},
+    {"id": "1a09-w20", "ko": "표", "hu": "jegy", "pos": "főnév"},
+    {"id": "1a09-w21", "ko": "버스", "hu": "busz", "pos": "főnév"},
+    {"id": "1a09-w22", "ko": "지하철", "hu": "metró", "pos": "főnév"},
+    {"id": "1a09-w23", "ko": "택시", "hu": "taxi", "pos": "főnév"},
+    {"id": "1a09-w24", "ko": "시작하다", "hu": "kezdeni; kezdődni", "pos": "ige", "noteHu": "Udvarias alakja: 시작해요."},
+    {"id": "1a09-w25", "ko": "끝나다", "hu": "véget érni", "pos": "ige", "noteHu": "Udvarias alakja: 끝나요."},
+    {"id": "1a09-w26", "ko": "기다리다", "hu": "várni", "pos": "ige", "noteHu": "Udvarias alakja: 기다려요."},
+    {"id": "1a09-w27", "ko": "늦다", "hu": "elkésni; késő", "pos": "ige", "noteHu": "Udvarias alakja: 늦어요."},
+    {"id": "1a09-w28", "ko": "바쁘다", "hu": "elfoglalt", "pos": "melléknév", "noteHu": "Udvarias alakja: 바빠요."},
+    {"id": "1a09-w29", "ko": "괜찮다", "hu": "rendben van, megfelel", "pos": "melléknév", "noteHu": "Udvarias alakja: 괜찮아요. Udvarias visszautasításként is mondják: köszönöm, nem kell."},
+    {"id": "1a09-w30", "ko": "같다", "hu": "ugyanolyan, ugyanaz", "pos": "melléknév", "noteHu": "Udvarias alakja: 같아요."}
+  ],
+  "grammar": [
+    {
+      "id": "1a09-g1",
+      "titleKo": "시 · 분 · 반",
+      "titleHu": "Hány óra van?",
+      "bodyHu": [
+        "Az órát koreai számmal mondjuk: 한 시, 두 시, 세 시. A percet kínai eredetűvel: 십 분, 이십 분.",
+        "Az időpont után 에 áll, ha azt mondod meg, mikor történik valami: 세 시에 = három órakor.",
+        "Az 오전 (délelőtt) és az 오후 (délután) az óra elé kerül: 오후 두 시 = délután két óra."
+      ],
+      "compareHu": "Vigyázz a féllel! A magyar a következő órára néz: „fél három”. A koreai az elmúlt órát mondja, és hozzáteszi a felet: 두 시 반, vagyis „két óra és fél”. Negyed és háromnegyed nincs: 두 시 십오 분 = negyed három.",
+      "table": [
+        {"whenHu": "óra: koreai szám", "form": "시", "example": "세 시 = három óra"},
+        {"whenHu": "perc: kínai eredetű szám", "form": "분", "example": "이십 분 = húsz perc"},
+        {"whenHu": "fél: az elmúlt óra után", "form": "반", "example": "두 시 반 = fél három"}
+      ],
+      "examples": [
+        {"id": "1a09-g1-e1", "ko": "지금 몇 시예요?", "hu": "Hány óra van most?"},
+        {"id": "1a09-g1-e2", "ko": "세 시 이십 분이에요.", "hu": "Három óra húsz perc van."},
+        {"id": "1a09-g1-e3", "ko": "영화는 일곱 시 반에 시작해요.", "hu": "A film fél nyolckor kezdődik."}
+      ]
+    },
+    {
+      "id": "1a09-g2",
+      "titleKo": "-(으)ㄹ까요?",
+      "titleHu": "Javaslat: Találkozzunk?",
+      "bodyHu": [
+        "Így javasolsz közös programot, és egyben meg is kérdezed a másikat.",
+        "Magánhangzóra végződő tőnél a ㄹ az utolsó szótag alá kerül: 가 → 갈까요? Mássalhangzó után 을까요 áll: 먹 → 먹을까요?",
+        "Gyakran áll mellette a 같이 (együtt). Így fogadhatod el: 네, 좋아요."
+      ],
+      "compareHu": "A magyar felszólító alakkal kérdez: „Menjünk?”, „Együnk valamit?” A koreaiban erre külön végződés van, és ebben már benne van a „mi”: 갈까요? = menjünk?",
+      "table": [
+        {"whenHu": "magánhangzó után", "form": "ㄹ까요?", "example": "가다 → 갈까요?"},
+        {"whenHu": "mássalhangzó után", "form": "을까요?", "example": "먹다 → 먹을까요?"}
+      ],
+      "examples": [
+        {"id": "1a09-g2-e1", "ko": "내일 만날까요?", "hu": "Találkozzunk holnap?"},
+        {"id": "1a09-g2-e2", "ko": "같이 영화를 볼까요?", "hu": "Megnézünk együtt egy filmet?"},
+        {"id": "1a09-g2-e3", "ko": "점심을 같이 먹을까요?", "hu": "Ebédeljünk együtt?"}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a09-d1",
+    "titleHu": "Mozi szombaton",
+    "settingHu": "Minjunnak van két mozijegye, és megkérdezi Annát, ráér-e.",
+    "lines": [
+      {"id": "1a09-d1-l1", "speaker": "민준", "ko": "안나 씨, 주말에 바빠요?", "hu": "Elfoglalt vagy a hétvégén, Anna?"},
+      {"id": "1a09-d1-l2", "speaker": "안나", "ko": "아니요, 괜찮아요.", "hu": "Nem, ráérek."},
+      {"id": "1a09-d1-l3", "speaker": "민준", "ko": "영화 표가 있어요. 같이 볼까요?", "hu": "Van mozijegyem. Megnézzük együtt?"},
+      {"id": "1a09-d1-l4", "speaker": "안나", "ko": "네, 좋아요! 언제 만날까요?", "hu": "Igen, szívesen! Mikor találkozzunk?"},
+      {"id": "1a09-d1-l5", "speaker": "민준", "ko": "토요일 오후 두 시 어때요?", "hu": "Szombat délután kettőkor jó lesz?"},
+      {"id": "1a09-d1-l6", "speaker": "안나", "ko": "영화가 몇 시에 시작해요?", "hu": "Hánykor kezdődik a film?"},
+      {"id": "1a09-d1-l7", "speaker": "민준", "ko": "두 시 반에 시작해요.", "hu": "Fél háromkor kezdődik."},
+      {"id": "1a09-d1-l8", "speaker": "안나", "ko": "좋아요. 토요일에 만나요!", "hu": "Rendben. Szombaton találkozunk!"}
+    ],
+    "notesHu": [
+      "어때요? = milyen?, mit szólsz hozzá? Időpontra, helyre és ételre is használhatod.",
+      "토요일에 = szombaton. A napok neve után is 에 áll, de az 오늘, a 내일 és a 지금 után nem.",
+      "A 토요일에 만나요 jelen idejű, de a jövőre vonatkozik. Búcsúzáskor mondják: „akkor szombaton találkozunk”.",
+      "Ha udvariasan nemet mondanál: 미안해요. 약속이 있어요. (Sajnálom, programom van.)"
+    ]
+  },
+  "exercises": [
+    {"id": "1a09-x01", "type": "listen", "audio": "1a09-w15", "promptKo": "금요일", "answer": "péntek", "options": ["péntek", "szerda", "vasárnap", "kedd"]},
+    {"id": "1a09-x02", "type": "listen", "audio": "1a09-w22", "promptKo": "지하철", "answer": "metró", "options": ["metró", "taxi", "busz", "jegy"]},
+    {"id": "1a09-x03", "type": "cloze", "before": "지금 ", "after": " 시예요.", "answer": "세", "options": ["세", "삼", "셋"], "hu": "Most három óra van.", "whyHu": "Az órát koreai számmal mondjuk, számlálószó előtt a 셋 alakja 세."},
+    {"id": "1a09-x04", "type": "cloze", "before": "두 시 ", "after": " 분이에요.", "answer": "십", "options": ["십", "열"], "hu": "Két óra tíz perc van.", "whyHu": "A percet kínai eredetű számmal mondjuk."},
+    {"id": "1a09-x05", "type": "cloze", "before": "14:30 = 오후 ", "after": "", "answer": "두 시 반", "options": ["두 시 반", "세 시 반"], "hu": "délután fél három", "whyHu": "A koreai az elmúlt órát mondja: két óra és fél."},
+    {"id": "1a09-x06", "type": "cloze", "before": "점심을 같이 먹", "after": "?", "answer": "을까요", "options": ["을까요", "까요"], "hu": "Ebédeljünk együtt?", "whyHu": "A 먹 mássalhangzóra végződik, ezért 을까요."},
+    {"id": "1a09-x07", "type": "order", "tokens": ["지금", "몇", "시예요?"], "hu": "Hány óra van most?", "audio": "1a09-g1-e1"},
+    {"id": "1a09-x08", "type": "order", "tokens": ["영화는", "일곱", "시", "반에", "시작해요."], "hu": "A film fél nyolckor kezdődik.", "audio": "1a09-g1-e3"},
+    {"id": "1a09-x09", "type": "listen", "audio": "1a09-g2-e1", "promptKo": "내일 만날까요?", "answer": "Találkozzunk holnap?", "options": ["Találkozzunk holnap?", "Találkozzunk ma?", "Ráérsz holnap?", "Mikor találkozzunk?"]},
+    {"id": "1a09-x10", "type": "listen", "audio": "1a09-d1-l7", "promptKo": "두 시 반에 시작해요.", "answer": "Fél háromkor kezdődik.", "options": ["Fél háromkor kezdődik.", "Fél kettőkor kezdődik.", "Két órakor kezdődik.", "Fél négykor kezdődik."]}
+  ]
+}

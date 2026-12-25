@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "1a-06",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "음식 주문",
+  "titleHu": "Rendelés az étteremben",
+  "goalHu": "A lecke végén tudsz ételt és italt rendelni, és meg tudod kérdezni, csípős-e valami.",
+  "vocab": [
+    {"id": "1a06-w01", "ko": "음식", "hu": "étel", "pos": "főnév"},
+    {"id": "1a06-w02", "ko": "메뉴", "hu": "étlap; étel az étlapon", "pos": "főnév"},
+    {"id": "1a06-w03", "ko": "김치", "hu": "kimcsi, erjesztett csípős zöldség", "pos": "főnév"},
+    {"id": "1a06-w04", "ko": "비빔밥", "hu": "bibimbap, rizs zöldségekkel összekeverve", "pos": "főnév"},
+    {"id": "1a06-w05", "ko": "불고기", "hu": "bulgogi, pácolt sült hús", "pos": "főnév"},
+    {"id": "1a06-w06", "ko": "냉면", "hu": "hideg tésztaleves", "pos": "főnév"},
+    {"id": "1a06-w07", "ko": "라면", "hu": "instant tésztaleves (koreai ramen)", "pos": "főnév"},
+    {"id": "1a06-w08", "ko": "국", "hu": "leves", "pos": "főnév", "extra": true},
+    {"id": "1a06-w09", "ko": "고기", "hu": "hús", "pos": "főnév"},
+    {"id": "1a06-w10", "ko": "생선", "hu": "hal (étel)", "pos": "főnév"},
+    {"id": "1a06-w11", "ko": "채소", "hu": "zöldség", "pos": "főnév", "extra": true},
+    {"id": "1a06-w12", "ko": "차", "hu": "tea", "pos": "főnév", "noteHu": "Ugyanígy hangzik az autó egyik neve is."},
+    {"id": "1a06-w13", "ko": "주스", "hu": "gyümölcslé", "pos": "főnév"},
+    {"id": "1a06-w14", "ko": "맥주", "hu": "sör", "pos": "főnév"},
+    {"id": "1a06-w15", "ko": "숟가락", "hu": "kanál", "pos": "főnév"},
+    {"id": "1a06-w16", "ko": "젓가락", "hu": "evőpálcika", "pos": "főnév"},
+    {"id": "1a06-w17", "ko": "개", "hu": "darab", "pos": "számlálószó", "noteHu": "한 개 = egy darab. Tárgyakra, gyümölcsre."},
+    {"id": "1a06-w18", "ko": "잔", "hu": "pohár, csésze", "pos": "számlálószó", "noteHu": "커피 두 잔 = két csésze kávé."},
+    {"id": "1a06-w19", "ko": "병", "hu": "üveg, palack", "pos": "számlálószó", "noteHu": "맥주 세 병 = három üveg sör."},
+    {"id": "1a06-w20", "ko": "그릇", "hu": "tál, tányér", "pos": "számlálószó", "noteHu": "비빔밥 한 그릇 = egy tál bibimbap."},
+    {"id": "1a06-w21", "ko": "주세요", "hu": "kérek …; adj …, kérlek", "pos": "kifejezés", "noteHu": "A 주다 (adni) udvarias kérő alakja.", "listWord": "주다"},
+    {"id": "1a06-w22", "ko": "시키다", "hu": "rendelni (ételt)", "pos": "ige", "noteHu": "Udvarias alakja: 시켜요.", "extra": true},
+    {"id": "1a06-w23", "ko": "맛있다", "hu": "finom", "pos": "melléknév", "noteHu": "Udvarias alakja: 맛있어요."},
+    {"id": "1a06-w24", "ko": "맵다", "hu": "csípős", "pos": "melléknév", "noteHu": "Udvarias alakja: 매워요. A ㅂ itt 우 lesz."},
+    {"id": "1a06-w25", "ko": "짜다", "hu": "sós", "pos": "melléknév", "noteHu": "Udvarias alakja: 짜요."},
+    {"id": "1a06-w26", "ko": "달다", "hu": "édes", "pos": "melléknév", "noteHu": "Udvarias alakja: 달아요."},
+    {"id": "1a06-w27", "ko": "배고프다", "hu": "éhes", "pos": "melléknév", "noteHu": "Udvarias alakja: 배고파요."},
+    {"id": "1a06-w28", "ko": "좀", "hu": "egy kicsit; légy szíves", "pos": "határozószó", "noteHu": "Kérésben udvariasabbá teszi a mondatot: 물 좀 주세요."},
+    {"id": "1a06-w29", "ko": "아주", "hu": "nagyon", "pos": "határozószó"},
+    {"id": "1a06-w30", "ko": "여기요", "hu": "elnézést! (pincérhívás)", "pos": "kifejezés", "noteHu": "Szó szerint: „itt!” Étteremben ez teljesen udvarias.", "listWord": "여기"}
+  ],
+  "grammar": [
+    {
+      "id": "1a06-g1",
+      "titleKo": "… 주세요",
+      "titleHu": "Kérek …",
+      "bodyHu": [
+        "Rendeléskor mondd ki, mit kérsz, és tedd utána a 주세요 szót. Tárgyrag nem kell: 커피 주세요 = kávét kérek.",
+        "Ha a mennyiséget is mondod, a sorrend ez: étel, szám, számlálószó, 주세요.",
+        "Itt a koreai számokat használjuk, az első négyet rövid alakban: 한, 두, 세, 네."
+      ],
+      "compareHu": "A magyarban a szám áll elöl: „két kávét kérek”. A koreaiban a kávé jön előbb, aztán a „két csésze”: 커피 두 잔 주세요. A számlálószó olyasmi, mint a „szál” a „három szál rózsa” kifejezésben, csak itt szinte mindig kell.",
+      "table": [
+        {"whenHu": "tárgy, darab", "form": "개", "example": "사과 한 개"},
+        {"whenHu": "pohár, csésze", "form": "잔", "example": "커피 두 잔"},
+        {"whenHu": "üveg", "form": "병", "example": "맥주 세 병"},
+        {"whenHu": "tál", "form": "그릇", "example": "냉면 네 그릇"}
+      ],
+      "examples": [
+        {"id": "1a06-g1-e1", "ko": "물 좀 주세요.", "hu": "Kérek egy kis vizet."},
+        {"id": "1a06-g1-e2", "ko": "커피 두 잔 주세요.", "hu": "Két kávét kérek."},
+        {"id": "1a06-g1-e3", "ko": "비빔밥 한 그릇 주세요.", "hu": "Egy bibimbapot kérek."}
+      ]
+    },
+    {
+      "id": "1a06-g2",
+      "titleKo": "안",
+      "titleHu": "Tagadás: nem",
+      "bodyHu": [
+        "Az ige vagy a melléknév elé tett 안 azt jelenti: „nem”: 먹어요 → 안 먹어요.",
+        "Ha az ige főnévből és a 하다 igéből áll, az 안 közvetlenül a 해요 elé kerül: 운동해요 → 운동 안 해요. A 좋아하다 kivétel: 안 좋아해요.",
+        "Ha a 하다 végű szó melléknév, az 안 az egész elé kerül: 안 피곤해요 = nem fáradt."
+      ],
+      "compareHu": "A szórend ismerős: „nem csípős” = 안 매워요. Az 있어요 tagadása viszont külön szó, az 없어요, ahogy a magyarban is „nincs” áll a „nem van” helyett.",
+      "table": [
+        {"whenHu": "ige vagy melléknév", "form": "안", "example": "매워요 → 안 매워요"},
+        {"whenHu": "főnév + 하다", "form": "안 해요", "example": "공부해요 → 공부 안 해요"},
+        {"whenHu": "van → nincs", "form": "없어요", "example": "있어요 → 없어요"}
+      ],
+      "examples": [
+        {"id": "1a06-g2-e1", "ko": "김치가 안 매워요.", "hu": "A kimcsi nem csípős."},
+        {"id": "1a06-g2-e2", "ko": "저는 고기를 안 먹어요.", "hu": "Nem eszem húst."},
+        {"id": "1a06-g2-e3", "ko": "오늘은 공부 안 해요.", "hu": "Ma nem tanulok."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a06-d1",
+    "titleHu": "Az étteremben",
+    "settingHu": "Anna és Minjun beülnek egy kis étterembe. A pincér (점원) az asztalukhoz lép.",
+    "lines": [
+      {"id": "1a06-d1-l1", "speaker": "점원", "ko": "어서 오세요. 메뉴 여기 있어요.", "hu": "Jó napot kívánok! Tessék, az étlap."},
+      {"id": "1a06-d1-l2", "speaker": "민준", "ko": "안나 씨, 뭐 먹어요?", "hu": "Mit eszel, Anna?"},
+      {"id": "1a06-d1-l3", "speaker": "안나", "ko": "비빔밥이 매워요?", "hu": "Csípős a bibimbap?"},
+      {"id": "1a06-d1-l4", "speaker": "민준", "ko": "아니요, 안 매워요. 아주 맛있어요.", "hu": "Nem, nem csípős. Nagyon finom."},
+      {"id": "1a06-d1-l5", "speaker": "안나", "ko": "여기요! 비빔밥 한 그릇 주세요.", "hu": "Elnézést! Egy bibimbapot kérek."},
+      {"id": "1a06-d1-l6", "speaker": "민준", "ko": "저는 냉면 주세요. 그리고 물 좀 주세요.", "hu": "Én hideg tésztalevest kérek. És egy kis vizet is."},
+      {"id": "1a06-d1-l7", "speaker": "점원", "ko": "네, 잠깐만요.", "hu": "Rendben, egy pillanat."},
+      {"id": "1a06-d1-l8", "speaker": "안나", "ko": "와, 맛있어요!", "hu": "Hű, de finom!"}
+    ],
+    "notesHu": [
+      "어서 오세요 = üdvözöljük! Üzletben és étteremben így köszöntik a vendéget. Nem kell rá válaszolni, elég egy biccentés.",
+      "점원 = eladó, felszolgáló.",
+      "잠깐만요 = egy pillanat! Akkor is jó, ha utat kérsz a tömegben.",
+      "Koreában az étkezéshez járó kisebb köretek, például a kimcsi, általában ingyenesek, és kérhetsz még belőlük."
+    ]
+  },
+  "exercises": [
+    {"id": "1a06-x01", "type": "listen", "audio": "1a06-w16", "promptKo": "젓가락", "answer": "evőpálcika", "options": ["evőpálcika", "kanál", "étlap; étel az étlapon", "hús"]},
+    {"id": "1a06-x02", "type": "listen", "audio": "1a06-w14", "promptKo": "맥주", "answer": "sör", "options": ["sör", "tea", "gyümölcslé", "leves"]},
+    {"id": "1a06-x03", "type": "cloze", "before": "커피 두 ", "after": " 주세요.", "answer": "잔", "options": ["잔", "그릇", "살"], "hu": "Két kávét kérek.", "whyHu": "A kávét csészével számoljuk: 잔."},
+    {"id": "1a06-x04", "type": "cloze", "before": "맥주 ", "after": " 병 주세요.", "answer": "세", "options": ["세", "셋", "삼"], "hu": "Három üveg sört kérek.", "whyHu": "Számlálószó előtt a 셋 rövid alakja áll: 세."},
+    {"id": "1a06-x05", "type": "cloze", "before": "김치가 ", "after": " 매워요.", "answer": "안", "options": ["안", "없어요", "아니요"], "hu": "A kimcsi nem csípős.", "whyHu": "Melléknév előtt a „nem” 안."},
+    {"id": "1a06-x06", "type": "cloze", "before": "비빔밥 한 그릇 ", "after": ".", "answer": "주세요", "options": ["주세요", "있어요", "먹어요"], "hu": "Egy bibimbapot kérek.", "whyHu": "Kéréskor a mondat végén 주세요 áll."},
+    {"id": "1a06-x07", "type": "order", "tokens": ["저는", "고기를", "안", "먹어요."], "hu": "Nem eszem húst.", "audio": "1a06-g2-e2"},
+    {"id": "1a06-x08", "type": "order", "tokens": ["커피", "두", "잔", "주세요."], "hu": "Két kávét kérek.", "audio": "1a06-g1-e2"},
+    {"id": "1a06-x09", "type": "listen", "audio": "1a06-g1-e1", "promptKo": "물 좀 주세요.", "answer": "Kérek egy kis vizet.", "options": ["Kérek egy kis vizet.", "Nem kérek vizet.", "Van víz.", "Két kávét kérek."]},
+    {"id": "1a06-x10", "type": "listen", "audio": "1a06-d1-l4", "promptKo": "아니요, 안 매워요. 아주 맛있어요.", "answer": "Nem, nem csípős. Nagyon finom.", "options": ["Nem, nem csípős. Nagyon finom.", "Igen, csípős. Nagyon finom.", "Nem, nem sós. Nagyon finom.", "Nem, nem csípős. Nagyon édes."]}
+  ]
+}

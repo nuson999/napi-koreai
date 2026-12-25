@@ -8,15 +8,15 @@
       "units": [
         {"id": "hangul", "file": "hangul.json", "titleKo": "한글", "titleHu": "A koreai írás"},
         {"id": "1a-01", "file": "1a-01.json", "titleKo": "소개", "titleHu": "Bemutatkozás"},
-        {"id": "1a-02", "titleKo": "물건", "titleHu": "Tárgyak"},
-        {"id": "1a-03", "titleKo": "장소", "titleHu": "Helyek"},
-        {"id": "1a-04", "titleKo": "하루", "titleHu": "Egy nap"},
-        {"id": "1a-05", "titleKo": "숫자와 연락처", "titleHu": "Számok és elérhetőségek"},
-        {"id": "1a-06", "titleKo": "음식 주문", "titleHu": "Rendelés az étteremben"},
-        {"id": "1a-07", "titleKo": "장보기", "titleHu": "Bevásárlás"},
-        {"id": "1a-08", "titleKo": "가족과 친구", "titleHu": "Család és barátok"},
-        {"id": "1a-09", "titleKo": "약속과 시간", "titleHu": "Találkozó és időpont"},
-        {"id": "1a-10", "titleKo": "지난 주말", "titleHu": "A múlt hétvége"}
+        {"id": "1a-02", "file": "1a-02.json", "titleKo": "물건", "titleHu": "Tárgyak"},
+        {"id": "1a-03", "file": "1a-03.json", "titleKo": "장소", "titleHu": "Helyek"},
+        {"id": "1a-04", "file": "1a-04.json", "titleKo": "하루", "titleHu": "Egy nap"},
+        {"id": "1a-05", "file": "1a-05.json", "titleKo": "숫자와 연락처", "titleHu": "Számok és elérhetőségek"},
+        {"id": "1a-06", "file": "1a-06.json", "titleKo": "음식 주문", "titleHu": "Rendelés az étteremben"},
+        {"id": "1a-07", "file": "1a-07.json", "titleKo": "장보기", "titleHu": "Bevásárlás"},
+        {"id": "1a-08", "file": "1a-08.json", "titleKo": "가족과 친구", "titleHu": "Család és barátok"},
+        {"id": "1a-09", "file": "1a-09.json", "titleKo": "약속과 시간", "titleHu": "Találkozó és időpont"},
+        {"id": "1a-10", "file": "1a-10.json", "titleKo": "지난 주말", "titleHu": "A múlt hétvége"}
       ]
     }
   ]

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "1a-07",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "장보기",
+  "titleHu": "Bevásárlás",
+  "goalHu": "A lecke végén meg tudod kérdezni, mi mennyibe kerül, és el tudod mondani, mit szeretnél venni.",
+  "vocab": [
+    {"id": "1a07-w01", "ko": "얼마", "hu": "mennyi? (ár)", "pos": "kérdőszó", "noteHu": "얼마예요? = mennyibe kerül?"},
+    {"id": "1a07-w02", "ko": "원", "hu": "von (koreai pénznem)", "pos": "számlálószó"},
+    {"id": "1a07-w03", "ko": "돈", "hu": "pénz", "pos": "főnév"},
+    {"id": "1a07-w04", "ko": "값", "hu": "ár, valaminek az ára", "pos": "főnév"},
+    {"id": "1a07-w05", "ko": "백", "hu": "száz", "pos": "számnév"},
+    {"id": "1a07-w06", "ko": "천", "hu": "ezer", "pos": "számnév"},
+    {"id": "1a07-w07", "ko": "만", "hu": "tízezer", "pos": "számnév", "noteHu": "A nagy számokat tízezresével számoljuk: 이만 = húszezer."},
+    {"id": "1a07-w08", "ko": "과일", "hu": "gyümölcs", "pos": "főnév"},
+    {"id": "1a07-w09", "ko": "배", "hu": "körte", "pos": "főnév", "noteHu": "Ugyanígy hangzik a „has” és a „hajó” koreai megfelelője is."},
+    {"id": "1a07-w10", "ko": "포도", "hu": "szőlő", "pos": "főnév"},
+    {"id": "1a07-w11", "ko": "수박", "hu": "görögdinnye", "pos": "főnév"},
+    {"id": "1a07-w12", "ko": "딸기", "hu": "eper", "pos": "főnév"},
+    {"id": "1a07-w13", "ko": "귤", "hu": "mandarin", "pos": "főnév", "extra": true},
+    {"id": "1a07-w14", "ko": "바나나", "hu": "banán", "pos": "főnév"},
+    {"id": "1a07-w15", "ko": "감자", "hu": "burgonya, krumpli", "pos": "főnév", "extra": true},
+    {"id": "1a07-w16", "ko": "양파", "hu": "vöröshagyma", "pos": "főnév", "extra": true},
+    {"id": "1a07-w17", "ko": "계란", "hu": "tojás", "pos": "főnév"},
+    {"id": "1a07-w18", "ko": "슈퍼마켓", "hu": "szupermarket", "pos": "főnév"},
+    {"id": "1a07-w19", "ko": "백화점", "hu": "áruház", "pos": "főnév"},
+    {"id": "1a07-w20", "ko": "카드", "hu": "kártya, bankkártya", "pos": "főnév"},
+    {"id": "1a07-w21", "ko": "사다", "hu": "venni, vásárolni", "pos": "ige", "noteHu": "Udvarias alakja: 사요."},
+    {"id": "1a07-w22", "ko": "팔다", "hu": "árulni, eladni", "pos": "ige", "noteHu": "Udvarias alakja: 팔아요."},
+    {"id": "1a07-w23", "ko": "싸다", "hu": "olcsó", "pos": "melléknév", "noteHu": "Udvarias alakja: 싸요."},
+    {"id": "1a07-w24", "ko": "비싸다", "hu": "drága", "pos": "melléknév", "noteHu": "Udvarias alakja: 비싸요."},
+    {"id": "1a07-w25", "ko": "크다", "hu": "nagy", "pos": "melléknév", "noteHu": "Udvarias alakja: 커요."},
+    {"id": "1a07-w26", "ko": "작다", "hu": "kicsi", "pos": "melléknév", "noteHu": "Udvarias alakja: 작아요."},
+    {"id": "1a07-w27", "ko": "많다", "hu": "sok", "pos": "melléknév", "noteHu": "Udvarias alakja: 많아요."},
+    {"id": "1a07-w28", "ko": "좋다", "hu": "jó", "pos": "melléknév", "noteHu": "Udvarias alakja: 좋아요."},
+    {"id": "1a07-w29", "ko": "모두", "hu": "összesen; mind", "pos": "határozószó"},
+    {"id": "1a07-w30", "ko": "너무", "hu": "túl, túlságosan", "pos": "határozószó", "noteHu": "Beszédben gyakran csak annyit jelent: „nagyon”."}
+  ],
+  "grammar": [
+    {
+      "id": "1a07-g1",
+      "titleKo": "하고",
+      "titleHu": "És, -val / -vel",
+      "bodyHu": [
+        "A 하고 két főnevet köt össze. Mindig ugyanaz az alakja, és az első szóhoz írjuk: 사과하고 배 = alma és körte.",
+        "Személy után azt is jelentheti, hogy valakivel együtt: 친구하고 = a barátommal.",
+        "Két mondat közé nem jó. Ott a 그리고 szót használd.",
+        "Írásban és címekben a 하고 helyett gyakran 와 vagy 과 áll: 가족과 친구 = család és barátok."
+      ],
+      "compareHu": "A magyarban az „és” önálló szó, a -val/-vel pedig rag. A koreaiban a 하고 mindkét szerepet betölti, és mindig hozzátapad az előtte álló szóhoz.",
+      "table": [
+        {"whenHu": "dolgok között: és", "form": "하고", "example": "사과하고 배"},
+        {"whenHu": "személy után: -val/-vel", "form": "하고", "example": "친구하고"}
+      ],
+      "examples": [
+        {"id": "1a07-g1-e1", "ko": "사과하고 딸기를 사요.", "hu": "Almát és epret veszek."},
+        {"id": "1a07-g1-e2", "ko": "감자하고 양파 주세요.", "hu": "Krumplit és hagymát kérek."},
+        {"id": "1a07-g1-e3", "ko": "친구하고 시장에 가요.", "hu": "Egy barátommal megyek a piacra."}
+      ]
+    },
+    {
+      "id": "1a07-g2",
+      "titleKo": "-고 싶어요",
+      "titleHu": "Szeretnék …",
+      "bodyHu": [
+        "Vedd az igetövet, és tedd utána: 고 싶어요. A tő sosem változik: 사다 → 사고 싶어요, 먹다 → 먹고 싶어요.",
+        "Kérdezni is ugyanígy lehet: 뭐 사고 싶어요? = Mit szeretnél venni?",
+        "Ha arról beszélsz, hogy más mit szeretne, az alak egy kicsit hosszabb: 안나 씨는 가고 싶어 해요 = Anna szeretne elmenni."
+      ],
+      "compareHu": "A magyarban a „szeretnék” általában a főnévi igenév előtt áll: „szeretnék venni”. A koreaiban fordítva: előbb a „venni”, aztán a „szeretnék”.",
+      "table": [
+        {"whenHu": "magánhangzóra végződő tő", "form": "고 싶어요", "example": "사다 → 사고 싶어요"},
+        {"whenHu": "mássalhangzóra végződő tő", "form": "고 싶어요", "example": "먹다 → 먹고 싶어요"}
+      ],
+      "examples": [
+        {"id": "1a07-g2-e1", "ko": "뭐 사고 싶어요?", "hu": "Mit szeretnél venni?"},
+        {"id": "1a07-g2-e2", "ko": "저는 수박을 먹고 싶어요.", "hu": "Görögdinnyét szeretnék enni."},
+        {"id": "1a07-g2-e3", "ko": "한국에 가고 싶어요.", "hu": "Koreába szeretnék menni."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a07-d1",
+    "titleHu": "A piacon",
+    "settingHu": "Anna gyümölcsöt vesz a piacon. A stand gazdája (주인) már integet neki.",
+    "lines": [
+      {"id": "1a07-d1-l1", "speaker": "주인", "ko": "어서 오세요! 오늘 과일이 아주 좋아요.", "hu": "Jó napot! Ma nagyon jó a gyümölcs."},
+      {"id": "1a07-d1-l2", "speaker": "안나", "ko": "딸기가 얼마예요?", "hu": "Mennyibe kerül az eper?"},
+      {"id": "1a07-d1-l3", "speaker": "주인", "ko": "만 원이에요.", "hu": "Tízezer von."},
+      {"id": "1a07-d1-l4", "speaker": "안나", "ko": "너무 비싸요. 귤은 얼마예요?", "hu": "Az túl drága. És a mandarin?"},
+      {"id": "1a07-d1-l5", "speaker": "주인", "ko": "귤은 싸요. 열 개에 오천 원이에요.", "hu": "A mandarin olcsó. Tíz darab ötezer von."},
+      {"id": "1a07-d1-l6", "speaker": "안나", "ko": "귤 열 개하고 배 두 개 주세요.", "hu": "Tíz mandarint és két körtét kérek."},
+      {"id": "1a07-d1-l7", "speaker": "주인", "ko": "네, 모두 만 천 원이에요.", "hu": "Rendben, összesen tizenegyezer von."},
+      {"id": "1a07-d1-l8", "speaker": "안나", "ko": "여기 있어요.", "hu": "Tessék."},
+      {"id": "1a07-d1-l9", "speaker": "주인", "ko": "감사합니다!", "hu": "Köszönöm!"}
+    ],
+    "notesHu": [
+      "Az árakat kínai eredetű számokkal mondjuk: 오천 원 = 5000 von, 이만 원 = 20 000 von. Tízezernél nem mondunk egyet: 만 원.",
+      "열 개에 = tíz darab ennyiért. Az 에 itt azt mutatja, mennyi jár az adott árért.",
+      "귤은 = a mandarin viszont. Az eperrel hasonlítják össze, ezért áll itt 은.",
+      "A párbeszéd árai csak példák."
+    ]
+  },
+  "exercises": [
+    {"id": "1a07-x01", "type": "listen", "audio": "1a07-w24", "promptKo": "비싸다", "answer": "drága", "options": ["drága", "olcsó", "nagy", "sok"]},
+    {"id": "1a07-x02", "type": "listen", "audio": "1a07-w17", "promptKo": "계란", "answer": "tojás", "options": ["tojás", "burgonya, krumpli", "vöröshagyma", "körte"]},
+    {"id": "1a07-x03", "type": "cloze", "before": "딸기가 ", "after": "예요?", "answer": "얼마", "options": ["얼마", "누구", "어디"], "hu": "Mennyibe kerül az eper?", "whyHu": "Az árat az 얼마 szóval kérdezzük meg."},
+    {"id": "1a07-x04", "type": "cloze", "before": "사과", "after": " 배를 사요.", "answer": "하고", "options": ["하고", "를", "는"], "hu": "Almát és körtét veszek.", "whyHu": "Két főnevet a 하고 köt össze, és az elsőhöz írjuk."},
+    {"id": "1a07-x05", "type": "cloze", "before": "저는 커피를 마시고 ", "after": ".", "answer": "싶어요", "options": ["싶어요", "주세요", "좋아요"], "hu": "Kávét szeretnék inni.", "whyHu": "-고 싶어요 = szeretnék."},
+    {"id": "1a07-x06", "type": "cloze", "before": "20 000 = ", "after": "", "answer": "이만", "options": ["이만", "이천", "이백"], "hu": "húszezer", "whyHu": "만 = tízezer, 이만 = két tízezres."},
+    {"id": "1a07-x07", "type": "order", "tokens": ["저는", "수박을", "먹고", "싶어요."], "hu": "Görögdinnyét szeretnék enni.", "audio": "1a07-g2-e2"},
+    {"id": "1a07-x08", "type": "order", "tokens": ["감자하고", "양파", "주세요."], "hu": "Krumplit és hagymát kérek.", "audio": "1a07-g1-e2"},
+    {"id": "1a07-x09", "type": "listen", "audio": "1a07-d1-l3", "promptKo": "만 원이에요.", "answer": "Tízezer von.", "options": ["Tízezer von.", "Ezer von.", "Száz von.", "Húszezer von."]},
+    {"id": "1a07-x10", "type": "listen", "audio": "1a07-g2-e1", "promptKo": "뭐 사고 싶어요?", "answer": "Mit szeretnél venni?", "options": ["Mit szeretnél venni?", "Mit szeretnél enni?", "Mennyibe kerül?", "Hová szeretnél menni?"]}
+  ]
+}

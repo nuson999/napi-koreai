@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "1a-02",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "물건",
+  "titleHu": "Tárgyak",
+  "goalHu": "A lecke végén meg tudod kérdezni, mi micsoda, és el tudod mondani, mid van és mid nincs.",
+  "vocab": [
+    {"id": "1a02-w01", "ko": "이거", "hu": "ez (a dolog)", "pos": "névmás", "noteHu": "Az 이것 beszélt nyelvi alakja. Olyasmire mondd, ami hozzád van közel.", "listWord": "이것"},
+    {"id": "1a02-w02", "ko": "그거", "hu": "az (a dolog nálad)", "pos": "névmás", "noteHu": "A 그것 beszélt nyelvi alakja. Olyasmi, ami a beszélgetőtársadhoz van közel.", "listWord": "그것"},
+    {"id": "1a02-w03", "ko": "저거", "hu": "az ott (mindkettőnktől távol)", "pos": "névmás", "noteHu": "A 저것 beszélt nyelvi alakja.", "listWord": "저것"},
+    {"id": "1a02-w04", "ko": "물건", "hu": "tárgy, holmi", "pos": "főnév"},
+    {"id": "1a02-w05", "ko": "책", "hu": "könyv", "pos": "főnév"},
+    {"id": "1a02-w06", "ko": "공책", "hu": "füzet", "pos": "főnév"},
+    {"id": "1a02-w07", "ko": "연필", "hu": "ceruza", "pos": "főnév"},
+    {"id": "1a02-w08", "ko": "볼펜", "hu": "golyóstoll", "pos": "főnév"},
+    {"id": "1a02-w09", "ko": "지우개", "hu": "radír", "pos": "főnév"},
+    {"id": "1a02-w10", "ko": "가방", "hu": "táska", "pos": "főnév"},
+    {"id": "1a02-w11", "ko": "지갑", "hu": "pénztárca", "pos": "főnév"},
+    {"id": "1a02-w12", "ko": "휴대폰", "hu": "mobiltelefon", "pos": "főnév", "noteHu": "Ugyanezt jelenti a 핸드폰 is.", "extra": true},
+    {"id": "1a02-w13", "ko": "컴퓨터", "hu": "számítógép", "pos": "főnév"},
+    {"id": "1a02-w14", "ko": "텔레비전", "hu": "televízió", "pos": "főnév", "noteHu": "Beszédben gyakran csak 티비."},
+    {"id": "1a02-w15", "ko": "시계", "hu": "óra (tárgy)", "pos": "főnév", "noteHu": "Karóra, falióra. Az időpontot más szóval mondjuk."},
+    {"id": "1a02-w16", "ko": "안경", "hu": "szemüveg", "pos": "főnév"},
+    {"id": "1a02-w17", "ko": "우산", "hu": "esernyő", "pos": "főnév"},
+    {"id": "1a02-w18", "ko": "열쇠", "hu": "kulcs", "pos": "főnév"},
+    {"id": "1a02-w19", "ko": "사진", "hu": "fénykép", "pos": "főnév"},
+    {"id": "1a02-w20", "ko": "책상", "hu": "íróasztal", "pos": "főnév"},
+    {"id": "1a02-w21", "ko": "침대", "hu": "ágy", "pos": "főnév"},
+    {"id": "1a02-w22", "ko": "문", "hu": "ajtó", "pos": "főnév"},
+    {"id": "1a02-w23", "ko": "창문", "hu": "ablak", "pos": "főnév"},
+    {"id": "1a02-w24", "ko": "방", "hu": "szoba", "pos": "főnév"},
+    {"id": "1a02-w25", "ko": "옷", "hu": "ruha", "pos": "főnév"},
+    {"id": "1a02-w26", "ko": "신발", "hu": "cipő", "pos": "főnév"},
+    {"id": "1a02-w27", "ko": "모자", "hu": "sapka, kalap", "pos": "főnév"},
+    {"id": "1a02-w28", "ko": "선물", "hu": "ajándék", "pos": "főnév"},
+    {"id": "1a02-w29", "ko": "있다", "hu": "van", "pos": "ige", "noteHu": "Udvarias alakja: 있어요."},
+    {"id": "1a02-w30", "ko": "없다", "hu": "nincs", "pos": "ige", "noteHu": "Udvarias alakja: 없어요."}
+  ],
+  "grammar": [
+    {
+      "id": "1a02-g1",
+      "titleKo": "이 · 그 · 저",
+      "titleHu": "Ez, az és amaz",
+      "bodyHu": [
+        "A koreai három részre osztja a teret. Az 이 arra mutat, ami hozzám van közel, a 그 arra, ami hozzád, a 저 pedig arra, ami mindkettőnktől távol van.",
+        "Önállóan ezeket használd: 이거, 그거, 저거. Főnév előtt csak ennyi kell: 이 책, 그 책, 저 책.",
+        "A 그 arra is jó, amiről már beszéltünk, akkor is, ha nem látjuk."
+      ],
+      "compareHu": "A magyarban többnyire két szót használunk: ez és az. A koreaiban az „az” kétfelé válik: nálad van (그), vagy messze mindkettőnktől (저). Névelő viszont nincs: 이 책 = ez a könyv.",
+      "table": [
+        {"whenHu": "hozzám közel", "form": "이", "example": "이거, 이 책"},
+        {"whenHu": "hozzád közel", "form": "그", "example": "그거, 그 책"},
+        {"whenHu": "mindkettőnktől távol", "form": "저", "example": "저거, 저 책"}
+      ],
+      "examples": [
+        {"id": "1a02-g1-e1", "ko": "이거 뭐예요?", "hu": "Mi ez?"},
+        {"id": "1a02-g1-e2", "ko": "저거는 시계예요.", "hu": "Az ott egy óra."},
+        {"id": "1a02-g1-e3", "ko": "이 책은 선물이에요.", "hu": "Ez a könyv ajándék."}
+      ]
+    },
+    {
+      "id": "1a02-g2",
+      "titleKo": "이 / 가 있어요 · 없어요",
+      "titleHu": "Van és nincs",
+      "bodyHu": [
+        "Az 이 vagy 가 a mondat alanyát jelöli: azt, ami van vagy nincs.",
+        "Az 있어요 azt jelenti: „van”, az 없어요 azt: „nincs”. A tagadáshoz nem kell külön „nem” szó.",
+        "Ugyanígy mondjuk azt is, hogy valakinek van valamije: 저는 우산이 있어요 = van esernyőm."
+      ],
+      "compareHu": "Ez magyar anyanyelvűként könnyű! A magyarban is az van vagy nincs, amit birtoklunk: „Van esernyőm.” A koreaiban azonban a birtokolt dolog neve nem kap -m, -d végződést, a birtokost pedig az 은 vagy 는 jelöli.",
+      "table": [
+        {"whenHu": "mássalhangzó után", "form": "이", "example": "우산 → 우산이 있어요"},
+        {"whenHu": "magánhangzó után", "form": "가", "example": "시계 → 시계가 없어요"}
+      ],
+      "examples": [
+        {"id": "1a02-g2-e1", "ko": "우산이 있어요?", "hu": "Van esernyőd?"},
+        {"id": "1a02-g2-e2", "ko": "저는 시계가 없어요.", "hu": "Nincs órám."},
+        {"id": "1a02-g2-e3", "ko": "저는 컴퓨터가 있어요.", "hu": "Van számítógépem."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a02-d1",
+    "titleHu": "Az ajándék",
+    "settingHu": "Anna és Minjun egy kávézóban ülnek. Minjun egy hosszú, keskeny csomagot tesz az asztalra.",
+    "lines": [
+      {"id": "1a02-d1-l1", "speaker": "안나", "ko": "이거 뭐예요?", "hu": "Mi ez?"},
+      {"id": "1a02-d1-l2", "speaker": "민준", "ko": "선물이에요.", "hu": "Ajándék."},
+      {"id": "1a02-d1-l3", "speaker": "안나", "ko": "선물이요? 감사합니다! 책이에요?", "hu": "Ajándék? Köszönöm! Könyv?"},
+      {"id": "1a02-d1-l4", "speaker": "민준", "ko": "아니요, 책이 아니에요.", "hu": "Nem, nem könyv."},
+      {"id": "1a02-d1-l5", "speaker": "안나", "ko": "아, 우산이에요!", "hu": "Ó, egy esernyő!"},
+      {"id": "1a02-d1-l6", "speaker": "민준", "ko": "안나 씨, 우산이 있어요?", "hu": "Van esernyőd, Anna?"},
+      {"id": "1a02-d1-l7", "speaker": "안나", "ko": "아니요, 없어요.", "hu": "Nem, nincs."},
+      {"id": "1a02-d1-l8", "speaker": "민준", "ko": "그 우산은 한국 우산이에요.", "hu": "Az az esernyő koreai."},
+      {"id": "1a02-d1-l9", "speaker": "안나", "ko": "와, 감사합니다!", "hu": "Hű, köszönöm!"}
+    ],
+    "notesHu": [
+      "책이 아니에요 = nem könyv. Ha valami nem az, aminek gondoljuk, a főnév után 이 vagy 가, majd 아니에요 áll.",
+      "선물이요? = Ajándék? Így kérdezünk vissza egy szóra: mássalhangzó után 이요, magánhangzó után 요 áll.",
+      "Minjun azt mondja: 그 우산, mert az esernyő már Anna kezében van.",
+      "Az 있어요? kérdésre elég ennyi: 있어요 vagy 없어요. Magyarul is így felelünk: „Van.” „Nincs.”"
+    ]
+  },
+  "exercises": [
+    {"id": "1a02-x01", "type": "listen", "audio": "1a02-w10", "promptKo": "가방", "answer": "táska", "options": ["táska", "könyv", "óra", "ceruza"]},
+    {"id": "1a02-x02", "type": "listen", "audio": "1a02-w18", "promptKo": "열쇠", "answer": "kulcs", "options": ["kulcs", "cipő", "ablak", "szemüveg"]},
+    {"id": "1a02-x03", "type": "cloze", "before": "우산", "after": " 있어요?", "answer": "이", "options": ["이", "가"], "hu": "Van esernyőd?", "whyHu": "Az 우산 mássalhangzóra végződik, ezért 이."},
+    {"id": "1a02-x04", "type": "cloze", "before": "저는 시계", "after": " 없어요.", "answer": "가", "options": ["가", "이"], "hu": "Nincs órám.", "whyHu": "A 시계 magánhangzóra végződik, ezért 가."},
+    {"id": "1a02-x05", "type": "cloze", "before": "저는 책이 ", "after": ".", "answer": "없어요", "options": ["없어요", "있어요", "아니에요"], "hu": "Nincs könyvem.", "whyHu": "Az 없어요 azt jelenti: „nincs”. Az 아니에요 azt jelentené, hogy valami nem az."},
+    {"id": "1a02-x06", "type": "cloze", "before": "", "after": " 책은 선물이에요.", "answer": "이", "options": ["이", "그", "저"], "hu": "Ez a könyv ajándék.", "whyHu": "Ami hozzám közel van: 이."},
+    {"id": "1a02-x07", "type": "order", "tokens": ["저는", "컴퓨터가", "있어요."], "hu": "Van számítógépem.", "audio": "1a02-g2-e3"},
+    {"id": "1a02-x08", "type": "order", "tokens": ["이", "책은", "선물이에요."], "hu": "Ez a könyv ajándék.", "audio": "1a02-g1-e3"},
+    {"id": "1a02-x09", "type": "listen", "audio": "1a02-g1-e1", "promptKo": "이거 뭐예요?", "answer": "Mi ez?", "options": ["Mi ez?", "Ki ő?", "Van könyved?", "Mi a neved?"]},
+    {"id": "1a02-x10", "type": "listen", "audio": "1a02-d1-l4", "promptKo": "아니요, 책이 아니에요.", "answer": "Nem, nem könyv.", "options": ["Nem, nem könyv.", "Nem, nincs könyvem.", "Igen, könyv.", "Nem, nem esernyő."]}
+  ]
+}

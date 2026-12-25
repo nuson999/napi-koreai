@@ -81,6 +81,14 @@ void main() {
         80,
         scrollable: find.byType(Scrollable).first,
       );
+      // Found isn't enough: it may still be behind the bottom bar.
+      await t.runAsync(
+        () => Scrollable.ensureVisible(
+          t.element(find.text(u.titleHu)),
+          alignment: 0.5,
+        ),
+      );
+      await t.pumpAndSettle();
       await t.tap(find.text(u.titleHu));
       await t.pumpAndSettle();
       await t.tap(find.text(S.start));

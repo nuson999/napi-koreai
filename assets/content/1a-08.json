@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "1a-08",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "가족과 친구",
+  "titleHu": "Család és barátok",
+  "goalHu": "A lecke végén be tudod mutatni a családodat, és tisztelettel tudsz beszélni az idősebbekről.",
+  "vocab": [
+    {"id": "1a08-w01", "ko": "가족", "hu": "család", "pos": "főnév"},
+    {"id": "1a08-w02", "ko": "부모님", "hu": "szülők", "pos": "főnév", "noteHu": "A 님 tiszteletet fejez ki."},
+    {"id": "1a08-w03", "ko": "아버지", "hu": "apa, édesapa", "pos": "főnév", "noteHu": "Bizalmasan: 아빠 (apu)."},
+    {"id": "1a08-w04", "ko": "어머니", "hu": "anya, édesanya", "pos": "főnév", "noteHu": "Bizalmasan: 엄마 (anyu)."},
+    {"id": "1a08-w05", "ko": "할아버지", "hu": "nagyapa, nagypapa", "pos": "főnév", "noteHu": "Idős bácsira is mondják."},
+    {"id": "1a08-w06", "ko": "할머니", "hu": "nagymama, nagyanya", "pos": "főnév", "noteHu": "Idős nénire is mondják."},
+    {"id": "1a08-w07", "ko": "형", "hu": "báty (férfi mondja)", "pos": "főnév", "noteHu": "Csak férfiak hívják így a bátyjukat vagy egy idősebb férfi barátjukat."},
+    {"id": "1a08-w08", "ko": "오빠", "hu": "báty (nő mondja)", "pos": "főnév", "noteHu": "Csak nők hívják így a bátyjukat vagy egy idősebb fiú barátjukat."},
+    {"id": "1a08-w09", "ko": "누나", "hu": "nővér (férfi mondja)", "pos": "főnév", "noteHu": "Csak férfiak hívják így a nővérüket vagy egy idősebb nőismerősüket."},
+    {"id": "1a08-w10", "ko": "언니", "hu": "nővér (nő mondja)", "pos": "főnév", "noteHu": "Csak nők hívják így a nővérüket vagy egy idősebb barátnőjüket."},
+    {"id": "1a08-w11", "ko": "동생", "hu": "kisebb testvér", "pos": "főnév", "noteHu": "Fiú és lány is lehet."},
+    {"id": "1a08-w12", "ko": "남동생", "hu": "öcs", "pos": "főnév"},
+    {"id": "1a08-w13", "ko": "여동생", "hu": "húg", "pos": "főnév"},
+    {"id": "1a08-w14", "ko": "남편", "hu": "férj", "pos": "főnév"},
+    {"id": "1a08-w15", "ko": "아내", "hu": "feleség", "pos": "főnév"},
+    {"id": "1a08-w16", "ko": "아들", "hu": "valakinek a fia", "pos": "főnév"},
+    {"id": "1a08-w17", "ko": "딸", "hu": "valakinek a lánya", "pos": "főnév"},
+    {"id": "1a08-w18", "ko": "아기", "hu": "kisbaba", "pos": "főnév"},
+    {"id": "1a08-w19", "ko": "남자", "hu": "férfi", "pos": "főnév"},
+    {"id": "1a08-w20", "ko": "여자", "hu": "nő", "pos": "főnév"},
+    {"id": "1a08-w21", "ko": "결혼", "hu": "házasságkötés, házasság", "pos": "főnév", "noteHu": "결혼하다 = megházasodni."},
+    {"id": "1a08-w22", "ko": "제", "hu": "az én …-m", "pos": "névmás", "noteHu": "Udvarias alak, a 저 birtokos alakja. Barátok között: 내.", "extra": true},
+    {"id": "1a08-w23", "ko": "명", "hu": "fő (emberek számlálásakor)", "pos": "számlálószó", "noteHu": "두 명 = két ember. Tisztelettel: 두 분."},
+    {"id": "1a08-w24", "ko": "같이", "hu": "együtt", "pos": "határozószó"},
+    {"id": "1a08-w25", "ko": "계시다", "hu": "lenni, tartózkodni valahol (tisztelettel)", "pos": "ige", "noteHu": "Udvarias alakja: 계세요. Az 있다 tiszteletteljes párja."},
+    {"id": "1a08-w26", "ko": "살다", "hu": "élni, lakni", "pos": "ige", "noteHu": "Udvarias alakja: 살아요."},
+    {"id": "1a08-w27", "ko": "예쁘다", "hu": "szép, csinos", "pos": "melléknév", "noteHu": "Udvarias alakja: 예뻐요."},
+    {"id": "1a08-w28", "ko": "친절하다", "hu": "kedves, segítőkész", "pos": "melléknév", "noteHu": "Udvarias alakja: 친절해요."},
+    {"id": "1a08-w29", "ko": "재미있다", "hu": "érdekes, szórakoztató", "pos": "melléknév", "noteHu": "Udvarias alakja: 재미있어요."},
+    {"id": "1a08-w30", "ko": "키", "hu": "testmagasság", "pos": "főnév", "noteHu": "키가 커요 = magas."}
+  ],
+  "grammar": [
+    {
+      "id": "1a08-g1",
+      "titleKo": "제 · 우리",
+      "titleHu": "Az én …-m és a mi …-nk",
+      "bodyHu": [
+        "A 제 azt jelenti: „az én”, és a főnév elé tesszük: 제 가방 = a táskám.",
+        "A családról és az otthonról a koreaiak inkább többes számban beszélnek: 우리 어머니 szó szerint „a mi anyánk”, de azt jelenti: „az édesanyám”.",
+        "Ha valaki másé, egyszerűen elé tesszük az illető nevét: 안나 씨 책 = Anna könyve. Írásban a kettő közé 의 is kerülhet: 안나 씨의 책.",
+        "Az 어머니세요 végén a 세요 tiszteletteljes alak. Erről a következő részben tanulsz."
+      ],
+      "compareHu": "A birtokos a magyarban is elöl áll: „Anna könyve”. A koreaiban viszont maga a birtok nem változik: nincs -m, -d, -ja végződés, a 가방 mindig 가방 marad.",
+      "table": [
+        {"whenHu": "az én …-m", "form": "제", "example": "제 가방 = a táskám"},
+        {"whenHu": "a mi családunk, otthonunk", "form": "우리", "example": "우리 집 = az otthonunk"},
+        {"whenHu": "valaki másé", "form": "név", "example": "민준 씨 누나 = Minjun nővére"}
+      ],
+      "examples": [
+        {"id": "1a08-g1-e1", "ko": "이분은 우리 어머니세요.", "hu": "Ő az édesanyám."},
+        {"id": "1a08-g1-e2", "ko": "제 동생은 대학생이에요.", "hu": "A kisebb testvérem egyetemista."},
+        {"id": "1a08-g1-e3", "ko": "민준 씨 누나는 의사예요.", "hu": "Minjun nővére orvos."}
+      ]
+    },
+    {
+      "id": "1a08-g2",
+      "titleKo": "-(으)세요",
+      "titleHu": "Tisztelettel másokról",
+      "bodyHu": [
+        "Ha szülőről, nagyszülőről, tanárról vagy ügyfélről beszélsz, az ige tiszteletteljes alakot kap: 가다 → 가세요.",
+        "Néhány igének külön tiszteleti alakja van: 있다 → 계세요 (van valahol), 먹다 és 마시다 → 드세요, 자다 → 주무세요. A ㄹ végű tő elveszti a ㄹ-t: 살다 → 사세요.",
+        "A főnév utáni 이에요 és 예요 helyett mássalhangzó után 이세요, magánhangzó után 세요 áll: 선생님이세요, 누구세요?",
+        "Magadról soha ne használd! Ugyanez az alak udvarias kérés is lehet: 앉으세요 = üljön le, kérem."
+      ],
+      "compareHu": "A magyarban azt tiszteljük meg, akihez beszélünk: „Ön olvas”, „tetszik olvasni”. A koreaiban azt is, akiről beszélünk, még ha nincs is jelen. Az édesapádról például így beszélsz egy barátodnak: 아버지는 신문을 읽으세요.",
+      "table": [
+        {"whenHu": "magánhangzó után", "form": "세요", "example": "가다 → 가세요"},
+        {"whenHu": "mássalhangzó után", "form": "으세요", "example": "읽다 → 읽으세요"},
+        {"whenHu": "külön szó", "form": "계세요", "example": "있다 → 계세요"}
+      ],
+      "examples": [
+        {"id": "1a08-g2-e1", "ko": "아버지는 신문을 읽으세요.", "hu": "Édesapám újságot olvas."},
+        {"id": "1a08-g2-e2", "ko": "할머니는 집에 계세요.", "hu": "A nagymamám otthon van."},
+        {"id": "1a08-g2-e3", "ko": "우리 어머니는 선생님이세요.", "hu": "Az édesanyám tanár."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a08-d1",
+    "titleHu": "A családi fotó",
+    "settingHu": "Anna telefonján Minjun meglát egy családi képet.",
+    "lines": [
+      {"id": "1a08-d1-l1", "speaker": "민준", "ko": "안나 씨, 이 사진은 뭐예요?", "hu": "Mi ez a kép, Anna?"},
+      {"id": "1a08-d1-l2", "speaker": "안나", "ko": "우리 가족 사진이에요.", "hu": "A családi fotónk."},
+      {"id": "1a08-d1-l3", "speaker": "민준", "ko": "이분은 누구세요?", "hu": "És ő kicsoda?"},
+      {"id": "1a08-d1-l4", "speaker": "안나", "ko": "우리 할머니세요. 아주 재미있으세요.", "hu": "A nagymamám. Nagyon szórakoztató."},
+      {"id": "1a08-d1-l5", "speaker": "민준", "ko": "부모님은 어디에 계세요?", "hu": "Hol vannak a szüleid?"},
+      {"id": "1a08-d1-l6", "speaker": "안나", "ko": "부다페스트에 계세요. 제 남동생도 부다페스트에 살아요.", "hu": "Budapesten. Az öcsém is Budapesten él."},
+      {"id": "1a08-d1-l7", "speaker": "민준", "ko": "남동생은 몇 살이에요?", "hu": "Hány éves az öcséd?"},
+      {"id": "1a08-d1-l8", "speaker": "안나", "ko": "열여덟 살이에요. 민준 씨는 형이 있어요?", "hu": "Tizennyolc. Neked van bátyád?"},
+      {"id": "1a08-d1-l9", "speaker": "민준", "ko": "아니요, 누나가 한 명 있어요.", "hu": "Nincs, de van egy nővérem."}
+    ],
+    "notesHu": [
+      "A magyar külön szóval nevezi meg a bátyot és az öcsöt, a nővért és a húgot. A koreai az idősebb testvéreknél még azt is figyeli, férfi vagy nő beszél-e.",
+      "Az öcsről nem kell tiszteletteljesen beszélni, ezért 몇 살이에요 és 살아요 áll. A nagymamánál és a szülőknél viszont -세요.",
+      "Anna azt kérdezi: 형이 있어요?, mert Minjun férfi. Egy nőtől így kérdezné: 오빠가 있어요?"
+    ]
+  },
+  "exercises": [
+    {"id": "1a08-x01", "type": "listen", "audio": "1a08-w06", "promptKo": "할머니", "answer": "nagymama, nagyanya", "options": ["nagymama, nagyanya", "nagyapa, nagypapa", "anya, édesanya", "feleség"]},
+    {"id": "1a08-x02", "type": "listen", "audio": "1a08-w13", "promptKo": "여동생", "answer": "húg", "options": ["húg", "öcs", "férj", "kisbaba"]},
+    {"id": "1a08-x03", "type": "cloze", "before": "이분은 ", "after": " 어머니세요.", "answer": "우리", "options": ["우리", "저", "누구"], "hu": "Ő az édesanyám.", "whyHu": "Az idősebb családtagok elé általában 우리 kerül. A 저 azt jelenti: „én”."},
+    {"id": "1a08-x04", "type": "cloze", "before": "할머니는 집에 ", "after": ".", "answer": "계세요", "options": ["계세요", "있어요"], "hu": "A nagymamám otthon van.", "whyHu": "A nagymamáról tisztelettel beszélünk, ezért 있어요 helyett 계세요."},
+    {"id": "1a08-x05", "type": "cloze", "before": "아버지는 신문을 읽", "after": ".", "answer": "으세요", "options": ["으세요", "세요"], "hu": "Édesapám újságot olvas.", "whyHu": "Az 읽 mássalhangzóra végződik, ezért 으세요."},
+    {"id": "1a08-x06", "type": "cloze", "before": "저는 대학생", "after": ".", "answer": "이에요", "options": ["이에요", "이세요"], "hu": "Egyetemista vagyok.", "whyHu": "Magadról soha ne beszélj tiszteletteljes alakban."},
+    {"id": "1a08-x07", "type": "order", "tokens": ["제", "동생은", "대학생이에요."], "hu": "A kisebb testvérem egyetemista.", "audio": "1a08-g1-e2"},
+    {"id": "1a08-x08", "type": "order", "tokens": ["누나가", "한", "명", "있어요."], "hu": "Van egy nővérem."},
+    {"id": "1a08-x09", "type": "listen", "audio": "1a08-d1-l3", "promptKo": "이분은 누구세요?", "answer": "És ő kicsoda?", "options": ["És ő kicsoda?", "Hány éves ő?", "Mi ez a kép?", "Hol vannak a szüleid?"]},
+    {"id": "1a08-x10", "type": "listen", "audio": "1a08-g2-e2", "promptKo": "할머니는 집에 계세요.", "answer": "A nagymamám otthon van.", "options": ["A nagymamám otthon van.", "A nagyapám otthon van.", "A nagymamám hazamegy.", "A nagymamám kórházban van."]}
+  ]
+}
