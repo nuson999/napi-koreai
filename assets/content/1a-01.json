@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "1a-01",
+  "level": "1A",
+  "type": "lesson",
+  "titleKo": "소개",
+  "titleHu": "Bemutatkozás",
+  "goalHu": "A lecke végén be tudsz mutatkozni: el tudod mondani, hogy hívnak, honnan jöttél, és mivel foglalkozol.",
+  "vocab": [
+    {"id": "1a01-w01", "ko": "안녕하세요", "hu": "jó napot! / szia! (udvariasan)", "pos": "köszönés", "noteHu": "Udvarias köszönés, a nap bármely szakában használható.", "listWord": "안녕하다"},
+    {"id": "1a01-w02", "ko": "저", "hu": "én (udvariasan)", "pos": "névmás", "noteHu": "Udvarias, szerény alak."},
+    {"id": "1a01-w03", "ko": "이름", "hu": "név", "pos": "főnév"},
+    {"id": "1a01-w04", "ko": "사람", "hu": "ember", "pos": "főnév", "noteHu": "Országnév után nemzetiséget jelent: 헝가리 사람 = magyar."},
+    {"id": "1a01-w05", "ko": "나라", "hu": "ország", "pos": "főnév"},
+    {"id": "1a01-w06", "ko": "한국", "hu": "Korea, Dél-Korea", "pos": "országnév"},
+    {"id": "1a01-w07", "ko": "헝가리", "hu": "Magyarország", "pos": "országnév", "extra": true},
+    {"id": "1a01-w08", "ko": "미국", "hu": "Egyesült Államok", "pos": "országnév"},
+    {"id": "1a01-w09", "ko": "일본", "hu": "Japán", "pos": "országnév"},
+    {"id": "1a01-w10", "ko": "중국", "hu": "Kína", "pos": "országnév"},
+    {"id": "1a01-w11", "ko": "학생", "hu": "diák, tanuló", "pos": "főnév"},
+    {"id": "1a01-w12", "ko": "대학생", "hu": "egyetemista", "pos": "főnév"},
+    {"id": "1a01-w13", "ko": "선생님", "hu": "tanár", "pos": "főnév", "noteHu": "Megszólításként is használják: tanár úr, tanárnő."},
+    {"id": "1a01-w14", "ko": "회사원", "hu": "irodai dolgozó, céges alkalmazott", "pos": "főnév", "extra": true},
+    {"id": "1a01-w15", "ko": "의사", "hu": "orvos", "pos": "főnév"},
+    {"id": "1a01-w16", "ko": "간호사", "hu": "ápoló", "pos": "főnév"},
+    {"id": "1a01-w17", "ko": "가수", "hu": "énekes", "pos": "főnév"},
+    {"id": "1a01-w18", "ko": "군인", "hu": "katona", "pos": "főnév"},
+    {"id": "1a01-w19", "ko": "친구", "hu": "barát", "pos": "főnév"},
+    {"id": "1a01-w20", "ko": "우리", "hu": "mi (többes szám); a mi …-unk/-ünk", "pos": "névmás", "noteHu": "Birtokos is lehet: 우리 선생님 = a tanárunk."},
+    {"id": "1a01-w21", "ko": "누구", "hu": "ki?", "pos": "kérdőszó"},
+    {"id": "1a01-w22", "ko": "뭐", "hu": "mi? / mit?", "pos": "kérdőszó", "noteHu": "A 무엇 rövid, beszélt nyelvi alakja."},
+    {"id": "1a01-w23", "ko": "어느", "hu": "melyik?", "pos": "kérdőszó", "noteHu": "Mindig főnév előtt áll: 어느 나라 = melyik ország."},
+    {"id": "1a01-w24", "ko": "이분", "hu": "ő (tisztelettel), ez a hölgy, ez az úr", "pos": "névmás", "noteHu": "Olyan valakire mondd, aki jelen van, például amikor tisztelettel bemutatod."},
+    {"id": "1a01-w25", "ko": "씨", "hu": "udvarias szócska a név után", "pos": "megszólítás", "noteHu": "안나 씨, 민준 씨. A saját neved után soha ne használd! Tanárnak, főnöknek se mondd."},
+    {"id": "1a01-w26", "ko": "네", "hu": "igen", "pos": "válasz"},
+    {"id": "1a01-w27", "ko": "아니요", "hu": "nem (válaszként)", "pos": "válasz"},
+    {"id": "1a01-w28", "ko": "만나서 반가워요", "hu": "örülök, hogy megismerhetlek", "pos": "kifejezés", "noteHu": "Első találkozáskor mondják. Szó szerint: „találkozva örülök”.", "listWord": "반갑다"},
+    {"id": "1a01-w29", "ko": "감사합니다", "hu": "köszönöm", "pos": "kifejezés", "listWord": "감사하다"},
+    {"id": "1a01-w30", "ko": "한국어", "hu": "koreai nyelv", "pos": "főnév"}
+  ],
+  "grammar": [
+    {
+      "id": "1a01-g1",
+      "titleKo": "이에요 / 예요",
+      "titleHu": "„Diák vagyok” – hogyan mondjuk, ki micsoda",
+      "bodyHu": [
+        "Ha azt mondod, hogy valaki vagy valami micsoda, a főnév után az 이에요 vagy 예요 végződés áll. A főnévvel egybeírjuk.",
+        "Az alak minden személyben ugyanaz. A 학생이에요 ezt mind jelentheti: „diák vagyok”, „diák vagy”, „(ő) diák”. Hogy kiről van szó, az a szövegkörnyezetből derül ki.",
+        "A kérdés ugyanígy néz ki, csak a hanglejtés emelkedik a mondat végén: 학생이에요?",
+        "Az 이름이 뭐예요? mondatban az 이름 utáni 이 az alanyt jelöli. Erről később tanulsz."
+      ],
+      "compareHu": "A magyarban jelen időben, harmadik személyben kimarad a létige: „Anna diák.” A koreaiban a végződést ilyenkor is ki kell tenni: 안나 씨는 학생이에요.",
+      "table": [
+        {"whenHu": "mássalhangzó után", "form": "이에요", "example": "학생 → 학생이에요"},
+        {"whenHu": "magánhangzó után", "form": "예요", "example": "가수 → 가수예요"}
+      ],
+      "examples": [
+        {"id": "1a01-g1-e1", "ko": "저는 학생이에요.", "hu": "Diák vagyok."},
+        {"id": "1a01-g1-e2", "ko": "이분은 의사예요.", "hu": "Ő orvos."},
+        {"id": "1a01-g1-e3", "ko": "이름이 뭐예요?", "hu": "Mi a neved?"}
+      ]
+    },
+    {
+      "id": "1a01-g2",
+      "titleKo": "은 / 는",
+      "titleHu": "Miről beszélünk? – a téma jelölése",
+      "bodyHu": [
+        "Az 은 vagy 는 azt jelöli, akiről vagy amiről a mondat szól. Közvetlenül a szóhoz írjuk, mint a magyar ragokat.",
+        "Ha már világos, kiről van szó, a téma el is maradhat: 학생이에요 = diák vagyok."
+      ],
+      "compareHu": "A magyar a mondat elejére teszi azt, amiről beszél: „Én diák vagyok, Minjun (ejtsd: mindzsun) meg irodai dolgozó.” A koreai is előre teszi, és raggal is megjelöli. Két alak van, mint az a/az névelőnél, de itt nem a következő, hanem az előző hang dönt.",
+      "table": [
+        {"whenHu": "mássalhangzó után", "form": "은", "example": "선생님 → 선생님은"},
+        {"whenHu": "magánhangzó után", "form": "는", "example": "저 → 저는"}
+      ],
+      "examples": [
+        {"id": "1a01-g2-e1", "ko": "저는 헝가리 사람이에요.", "hu": "Magyar vagyok."},
+        {"id": "1a01-g2-e2", "ko": "선생님은 한국 사람이에요.", "hu": "A tanár koreai."},
+        {"id": "1a01-g2-e3", "ko": "민준 씨는 회사원이에요.", "hu": "Minjun irodai dolgozó."}
+      ]
+    }
+  ],
+  "dialog": {
+    "id": "1a01-d1",
+    "titleHu": "Az első találkozás",
+    "settingHu": "Anna nemrég érkezett Budapestről Szöulba. Egy nyelvi klubban megismerkedik Minjunnal (ejtsd: mindzsun).",
+    "lines": [
+      {"id": "1a01-d1-l1", "speaker": "민준", "ko": "안녕하세요? 저는 민준이에요.", "hu": "Szia! Minjun vagyok."},
+      {"id": "1a01-d1-l2", "speaker": "안나", "ko": "안녕하세요? 저는 안나예요.", "hu": "Szia! Én Anna vagyok."},
+      {"id": "1a01-d1-l3", "speaker": "민준", "ko": "안나 씨는 어느 나라 사람이에요?", "hu": "Melyik országból jöttél, Anna?"},
+      {"id": "1a01-d1-l4", "speaker": "안나", "ko": "저는 헝가리 사람이에요.", "hu": "Magyar vagyok."},
+      {"id": "1a01-d1-l5", "speaker": "민준", "ko": "안나 씨는 대학생이에요?", "hu": "Egyetemista vagy?"},
+      {"id": "1a01-d1-l6", "speaker": "안나", "ko": "네, 대학생이에요. 민준 씨는요?", "hu": "Igen, egyetemista vagyok. És te?"},
+      {"id": "1a01-d1-l7", "speaker": "민준", "ko": "저는 회사원이에요.", "hu": "Én irodában dolgozom."},
+      {"id": "1a01-d1-l8", "speaker": "안나", "ko": "만나서 반가워요.", "hu": "Örülök, hogy megismerhetlek."},
+      {"id": "1a01-d1-l9", "speaker": "민준", "ko": "네, 반가워요!", "hu": "Én is örülök!"}
+    ],
+    "notesHu": [
+      "A „te” szót a koreai ritkán mondja ki. Helyette a másik nevét használja: 안나 씨는 대학생이에요? = Egyetemista vagy?",
+      "민준 씨는요? = És te? A név és a 는 után egyszerűen 요 áll, a kérdést nem kell megismételni.",
+      "A -요 végű alak udvarias, de barátságos. Hivatalos helyzetben ezt hallod: 저는 안나입니다. (Anna vagyok.) Kérdésben: 학생입니까? (Ön diák?)",
+      "A leckékben tegezve fordítunk, mert a szereplők fiatalok. A -요 alak azonban udvarias, ezért ugyanezeket a mondatokat magázva is fordíthatnánk."
+    ]
+  },
+  "exercises": [
+    {"id": "1a01-x01", "type": "listen", "audio": "1a01-w12", "promptKo": "대학생", "answer": "egyetemista", "options": ["egyetemista", "tanár", "ápoló", "katona"]},
+    {"id": "1a01-x02", "type": "listen", "audio": "1a01-w10", "promptKo": "중국", "answer": "Kína", "options": ["Japán", "Kína", "Korea", "Magyarország"]},
+    {"id": "1a01-x03", "type": "cloze", "before": "저는 학생", "after": ".", "answer": "이에요", "options": ["이에요", "예요"], "hu": "Diák vagyok.", "whyHu": "A 학생 mássalhangzóra végződik, ezért 이에요."},
+    {"id": "1a01-x04", "type": "cloze", "before": "이분은 가수", "after": ".", "answer": "예요", "options": ["이에요", "예요"], "hu": "Ő énekes.", "whyHu": "A 가수 magánhangzóra végződik, ezért 예요."},
+    {"id": "1a01-x05", "type": "cloze", "before": "선생님", "after": " 한국 사람이에요.", "answer": "은", "options": ["은", "는"], "hu": "A tanár koreai.", "whyHu": "A 선생님 mássalhangzóra végződik, ezért 은."},
+    {"id": "1a01-x06", "type": "cloze", "before": "민준 씨", "after": " 회사원이에요.", "answer": "는", "options": ["은", "는"], "hu": "Minjun irodai dolgozó.", "whyHu": "A 씨 magánhangzóra végződik, ezért 는."},
+    {"id": "1a01-x07", "type": "order", "tokens": ["저는", "헝가리", "사람이에요."], "hu": "Magyar vagyok.", "audio": "1a01-g2-e1"},
+    {"id": "1a01-x08", "type": "order", "tokens": ["안나 씨는", "어느", "나라", "사람이에요?"], "hu": "Melyik országból jöttél, Anna?", "audio": "1a01-d1-l3"},
+    {"id": "1a01-x09", "type": "listen", "audio": "1a01-g1-e2", "promptKo": "이분은 의사예요.", "answer": "Ő orvos.", "options": ["Ő orvos.", "Ő énekes.", "Orvos vagyok.", "Ő a barátom."]},
+    {"id": "1a01-x10", "type": "listen", "audio": "1a01-d1-l8", "promptKo": "만나서 반가워요.", "answer": "Örülök, hogy megismerhetlek.", "options": ["Köszönöm.", "Örülök, hogy megismerhetlek.", "Mi a neved?", "Egyetemista vagyok."]}
+  ]
+}

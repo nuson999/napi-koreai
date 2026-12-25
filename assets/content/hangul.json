@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "id": "hangul",
+  "level": "1A",
+  "type": "hangul",
+  "titleKo": "한글",
+  "titleHu": "A koreai írás",
+  "goalHu": "A lecke végén el tudod olvasni a koreai szótagokat. A kiejtést magyar betűkkel is megmutatjuk, de csak itt: a többi leckében már a hangult olvasod.",
+  "groups": [
+    {
+      "id": "hg-1",
+      "titleHu": "Alapmagánhangzók",
+      "introHu": [
+        "A hangul betűírás, de a betűket szótagokba rendezi. Egy szótagban mindig van magánhangzó.",
+        "Ha a szótag magánhangzóval kezdődik, a magánhangzó elé vagy fölé egy néma ㅇ kerül: ㅏ → 아, ㅗ → 오."
+      ],
+      "letters": [
+        {"id": "hg-v01", "ko": "ㅏ", "say": "아", "hu": "á (röviden)", "tipHu": "Mint a magyar á, de rövid."},
+        {"id": "hg-v02", "ko": "ㅓ", "say": "어", "hu": "a és o között", "tipHu": "Mondj magyar o-t, de nyisd kicsit jobban a szád, és ne kerekítsd az ajkad."},
+        {"id": "hg-v03", "ko": "ㅗ", "say": "오", "hu": "o", "tipHu": "Zártabb a magyar o-nál, olyan, mint egy rövid ó."},
+        {"id": "hg-v04", "ko": "ㅜ", "say": "우", "hu": "u", "tipHu": "Mint a magyar u."},
+        {"id": "hg-v05", "ko": "ㅡ", "say": "으", "hu": "u, széles ajakkal", "tipHu": "Mondj u-t úgy, hogy közben mosolyogsz: az ajkad széles, nem kerek."},
+        {"id": "hg-v06", "ko": "ㅣ", "say": "이", "hu": "i", "tipHu": "Mint a magyar i."},
+        {"id": "hg-v07", "ko": "ㅐ", "say": "애", "hu": "e", "tipHu": "A mai beszédben az ㅐ és az ㅔ egyformán hangzik."},
+        {"id": "hg-v08", "ko": "ㅔ", "say": "에", "hu": "e", "tipHu": "Valahol a magyar e és é között van."}
+      ]
+    },
+    {
+      "id": "hg-2",
+      "titleHu": "Alapmássalhangzók",
+      "introHu": [
+        "A mássalhangzó a magánhangzó elé vagy fölé kerül: ㄱ + ㅏ = 가, ㄱ + ㅗ = 고.",
+        "A ㄱ, ㄷ, ㅂ és ㅈ szó elején zöngétlen; két magánhangzó között, valamint n, m, ng és l után zöngés. A betű ugyanaz marad."
+      ],
+      "letters": [
+        {"id": "hg-c01", "ko": "ㄱ", "say": "가", "hu": "k / g", "tipHu": "Szó elején gyenge k, magánhangzók között g."},
+        {"id": "hg-c02", "ko": "ㄴ", "say": "나", "hu": "n", "tipHu": "Mint a magyar n."},
+        {"id": "hg-c03", "ko": "ㄷ", "say": "다", "hu": "t / d", "tipHu": "Szó elején gyenge t, magánhangzók között d."},
+        {"id": "hg-c04", "ko": "ㄹ", "say": "라", "hu": "r / l", "tipHu": "Magánhangzók között egyetlen gyors r, szótag végén l."},
+        {"id": "hg-c05", "ko": "ㅁ", "say": "마", "hu": "m", "tipHu": "Mint a magyar m."},
+        {"id": "hg-c06", "ko": "ㅂ", "say": "바", "hu": "p / b", "tipHu": "Szó elején gyenge p, magánhangzók között b."},
+        {"id": "hg-c07", "ko": "ㅅ", "say": "사", "hu": "sz", "tipHu": "Mint a magyar sz, de i előtt lágy s: 시."},
+        {"id": "hg-c08", "ko": "ㅇ", "say": "아", "hu": "néma / ng", "tipHu": "Szótag elején néma, szótag végén ng, mint a „hang” szóban, de a g nem hallatszik."},
+        {"id": "hg-c09", "ko": "ㅈ", "say": "자", "hu": "cs / dzs", "tipHu": "Lágyabb a magyar cs-nél. Magánhangzók között dzs."},
+        {"id": "hg-c10", "ko": "ㅎ", "say": "하", "hu": "h", "tipHu": "Mint a magyar h. Két magánhangzó között alig hallatszik."}
+      ]
+    },
+    {
+      "id": "hg-3",
+      "titleHu": "Magánhangzók j-vel",
+      "introHu": [
+        "Ha a magánhangzó rövid vonala megkettőződik, egy j hang kerül elé: ㅏ → ㅑ."
+      ],
+      "letters": [
+        {"id": "hg-y01", "ko": "ㅑ", "say": "야", "hu": "já (röviden)", "tipHu": "j + ㅏ"},
+        {"id": "hg-y02", "ko": "ㅕ", "say": "여", "hu": "j + ㅓ", "tipHu": "A „ja” és a „jo” között."},
+        {"id": "hg-y03", "ko": "ㅛ", "say": "요", "hu": "jo", "tipHu": "j + ㅗ. Ezt hallod a legtöbb udvarias mondat végén."},
+        {"id": "hg-y04", "ko": "ㅠ", "say": "유", "hu": "ju", "tipHu": "j + ㅜ"},
+        {"id": "hg-y05", "ko": "ㅒ", "say": "얘", "hu": "je", "tipHu": "Ritka betű."},
+        {"id": "hg-y06", "ko": "ㅖ", "say": "예", "hu": "je", "tipHu": "A 예 az „igen” hivatalosabb alakja is."}
+      ]
+    },
+    {
+      "id": "hg-4",
+      "titleHu": "Hehezetes és feszes mássalhangzók",
+      "introHu": [
+        "A hehezetes hangoknál erős levegőáram jön ki a szádon. Tarts egy papírlapot a szád elé: meg kell mozdulnia.",
+        "A feszes hangokat kettőzött betű jelöli, de nem hosszúak, és nem jár velük erős levegő. Jó hír: a magyar k, t és p sem hehezetes, ezért a ㄲ, ㄸ és ㅃ neked könnyebb lesz, mint egy angol anyanyelvűnek."
+      ],
+      "letters": [
+        {"id": "hg-a01", "ko": "ㅋ", "say": "카", "hu": "k + h", "tipHu": "k, utána erős levegővel."},
+        {"id": "hg-a02", "ko": "ㅌ", "say": "타", "hu": "t + h", "tipHu": "t, utána erős levegővel."},
+        {"id": "hg-a03", "ko": "ㅍ", "say": "파", "hu": "p + h", "tipHu": "p, utána erős levegővel. Nem f!"},
+        {"id": "hg-a04", "ko": "ㅊ", "say": "차", "hu": "cs + h", "tipHu": "cs, utána erős levegővel."},
+        {"id": "hg-t01", "ko": "ㄲ", "say": "까", "hu": "feszes k", "tipHu": "Mint a magyar k, de feszesebb torokkal."},
+        {"id": "hg-t02", "ko": "ㄸ", "say": "따", "hu": "feszes t", "tipHu": "Mint a magyar t, de feszesebben."},
+        {"id": "hg-t03", "ko": "ㅃ", "say": "빠", "hu": "feszes p", "tipHu": "Mint a magyar p, de feszesebben."},
+        {"id": "hg-t04", "ko": "ㅆ", "say": "싸", "hu": "feszes sz", "tipHu": "Erős, éles sz."},
+        {"id": "hg-t05", "ko": "ㅉ", "say": "짜", "hu": "feszes cs", "tipHu": "Kemény cs, levegő nélkül."}
+      ]
+    },
+    {
+      "id": "hg-5",
+      "titleHu": "Összetett magánhangzók",
+      "introHu": [
+        "Két magánhangzó egy szótagban összeolvad. Az első hangból nagyon rövid u lesz. Egy kivétel van: ㅢ.",
+        "Ez a három a mai beszédben egyformán hangzik: ㅙ, ㅚ és ㅞ."
+      ],
+      "letters": [
+        {"id": "hg-d01", "ko": "ㅘ", "say": "와", "hu": "uá (egy szótag)", "tipHu": "ㅗ + ㅏ"},
+        {"id": "hg-d02", "ko": "ㅝ", "say": "워", "hu": "u + ㅓ", "tipHu": "ㅜ + ㅓ"},
+        {"id": "hg-d03", "ko": "ㅚ", "say": "외", "hu": "ue (egy szótag)", "tipHu": "ㅗ + ㅣ, de a kiejtése nem „oi”, hanem „ue”."},
+        {"id": "hg-d04", "ko": "ㅙ", "say": "왜", "hu": "ue (egy szótag)", "tipHu": "ㅗ + ㅐ. Önállóan azt jelenti: miért?"},
+        {"id": "hg-d05", "ko": "ㅞ", "say": "웨", "hu": "ue (egy szótag)", "tipHu": "ㅜ + ㅔ"},
+        {"id": "hg-d06", "ko": "ㅟ", "say": "위", "hu": "ui (egy szótag)", "tipHu": "ㅜ + ㅣ"},
+        {"id": "hg-d07", "ko": "ㅢ", "say": "의", "hu": "ㅡ + i (egy szótag)", "tipHu": "ㅡ + ㅣ, gyorsan összemondva."}
+      ]
+    },
+    {
+      "id": "hg-6",
+      "titleHu": "Szótagzáró mássalhangzók",
+      "introHu": [
+        "A szótag alján is állhat mássalhangzó: ㅎ + ㅏ + ㄴ = 한.",
+        "Szótag végén csak hét hang ejthető: k, n, t, l, m, p és ng. A k, t és p hangot elharapjuk: elzárod a levegő útját, de a végén nem engeded ki.",
+        "Ha a következő szótag néma ㅇ jellel kezdődik, a záró hang átkerül oda: 한국어 → [한구거]."
+      ],
+      "letters": [
+        {"id": "hg-b01", "ko": "악", "say": "악", "hu": "ák", "tipHu": "A végén elharapott k. Így szól a ㅋ és a ㄲ is."},
+        {"id": "hg-b02", "ko": "안", "say": "안", "hu": "án", "tipHu": "A végén n."},
+        {"id": "hg-b03", "ko": "앋", "say": "앋", "hu": "át", "tipHu": "A végén elharapott t. Szótag végén a ㅅ, ㅆ, ㅈ, ㅊ, ㅌ és ㅎ is t-nek hangzik."},
+        {"id": "hg-b04", "ko": "알", "say": "알", "hu": "ál", "tipHu": "A végén l."},
+        {"id": "hg-b05", "ko": "암", "say": "암", "hu": "ám", "tipHu": "A végén m."},
+        {"id": "hg-b06", "ko": "압", "say": "압", "hu": "áp", "tipHu": "A végén elharapott p. Így szól a ㅍ is."},
+        {"id": "hg-b07", "ko": "앙", "say": "앙", "hu": "áng", "tipHu": "A végén ng, de a g nem hallatszik külön."}
+      ]
+    }
+  ],
+  "reading": {
+    "titleHu": "Olvasd el!",
+    "introHu": "Ezeket a szavakat már el tudod olvasni. Próbáld meg előbb egyedül, aztán hallgasd meg.",
+    "words": [
+      {"id": "hg-r01", "ko": "나무", "hu": "fa", "readHu": "námu"},
+      {"id": "hg-r02", "ko": "바다", "hu": "tenger", "readHu": "pádá"},
+      {"id": "hg-r03", "ko": "아이", "hu": "gyerek", "readHu": "ái"},
+      {"id": "hg-r04", "ko": "우유", "hu": "tej", "readHu": "uju"},
+      {"id": "hg-r05", "ko": "커피", "hu": "kávé", "readHu": "kapi (hehezetes k és p; az első magánhangzó az a és az o között van)"},
+      {"id": "hg-r06", "ko": "빵", "hu": "kenyér", "readHu": "páng (feszes p, a g nem hallatszik)"},
+      {"id": "hg-r07", "ko": "꽃", "hu": "virág", "readHu": "kot (feszes k)"},
+      {"id": "hg-r08", "ko": "물", "hu": "víz", "readHu": "mul"},
+      {"id": "hg-r09", "ko": "밥", "hu": "főtt rizs, étel", "readHu": "páp"},
+      {"id": "hg-r10", "ko": "사과", "hu": "alma", "readHu": "szá-guá (két szótag)"},
+      {"id": "hg-r11", "ko": "의자", "hu": "szék", "readHu": "ui-dzsá (az u széles ajakkal)"},
+      {"id": "hg-r12", "ko": "한글", "hu": "a koreai írás", "readHu": "hán-gul (az u széles ajakkal)"}
+    ]
+  },
+  "exercises": [
+    {"id": "hg-x01", "type": "listen", "audio": "hg-v01", "promptKo": "아", "answer": "아", "options": ["아", "어", "오", "이"], "optionsKo": true},
+    {"id": "hg-x02", "type": "listen", "audio": "hg-v03", "promptKo": "오", "answer": "오", "options": ["우", "오", "으", "아"], "optionsKo": true},
+    {"id": "hg-x03", "type": "listen", "audio": "hg-c05", "promptKo": "마", "answer": "마", "options": ["나", "바", "마", "라"], "optionsKo": true},
+    {"id": "hg-x04", "type": "listen", "audio": "hg-c07", "promptKo": "사", "answer": "사", "options": ["사", "자", "하", "다"], "optionsKo": true},
+    {"id": "hg-x05", "type": "listen", "audio": "hg-r01", "promptKo": "나무", "answer": "나무", "options": ["나무", "바다", "우유", "커피"], "optionsKo": true},
+    {"id": "hg-x06", "type": "listen", "audio": "hg-r10", "promptKo": "사과", "answer": "사과", "options": ["의자", "사과", "아이", "바다"], "optionsKo": true},
+    {"id": "hg-x07", "type": "cloze", "before": "ㅎ + ㅏ + ㄴ = ", "after": "", "answer": "한", "options": ["한", "난", "항"], "hu": "Rakd össze a szótagot!", "whyHu": "Balra fent ㅎ, mellette ㅏ, alul ㄴ: 한."},
+    {"id": "hg-x08", "type": "cloze", "before": "ㅁ + ㅜ + ㄹ = ", "after": "", "answer": "물", "options": ["몰", "물", "룸"], "hu": "Rakd össze a szótagot! (víz)", "whyHu": "Fent ㅁ, alatta ㅜ, legalul ㄹ: 물."},
+    {"id": "hg-x09", "type": "cloze", "before": "ㅇ + ㅗ = ", "after": "", "answer": "오", "options": ["오", "우", "고"], "hu": "Rakd össze a szótagot!", "whyHu": "Az elöl álló ㅇ néma, ezért csak az o hallatszik."}
+  ]
+}
