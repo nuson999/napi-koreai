@@ -268,7 +268,9 @@ class _ClozeState extends State<_Cloze> {
       children: [
         Text(S.clozePrompt, style: text.titleLarge),
         const SizedBox(height: 20),
-        Ko('${x.before}${_done ? x.answer : ' ＿＿ '}${x.after}', size: 26),
+        // No spaces around the gap: whether the missing part is written
+        // together with the word before it is part of the lesson.
+        Ko('${x.before}${_done ? x.answer : '＿＿'}${x.after}', size: 26),
         const SizedBox(height: 6),
         Text(x.hu, style: text.bodyLarge?.copyWith(color: C.muted)),
         const SizedBox(height: 28),
