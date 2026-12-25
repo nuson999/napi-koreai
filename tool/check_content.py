@@ -1,6 +1,8 @@
 """Checks the lesson content. Exit code 1 on any problem.
 
-Usage: python tool/check_content.py [--no-audio] [--words words.txt]
+Usage: python tool/check_content.py [--no-audio] [--words words.txt] [--clips clips.json]
+
+--clips writes the list a text-to-speech tool needs: [{"id", "text"}, ...]
 """
 import argparse, json, pathlib, re, sys
 
@@ -79,6 +81,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-audio", action="store_true")
     ap.add_argument("--words", help="UTF-8 copy of the NIKL learner word list")
+    ap.add_argument("--clips", help="write the texts to record to this file")
     a = ap.parse_args()
 
     index = json.loads((CONTENT / "index.json").read_text(encoding="utf-8"))
@@ -145,6 +148,10 @@ def main():
                 err(w, "tokens differ from the clip text")
             if x["type"] == "cloze":
                 check_particles(w, x["before"] + x["answer"] + x["after"])
+
+    if a.clips:
+        pathlib.Path(a.clips).write_text(
+            json.dumps(clips, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if not a.no_audio:
         want, got = {c["id"] for c in clips}, {p.stem for p in AUDIO.glob("*.mp3")}

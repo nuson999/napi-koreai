@@ -12,6 +12,7 @@ previewing screens during development.
 | `lib/strings.dart` | Every interface text (Hungarian) |
 | `lib/srs/study.dart` | Deck, daily limits, FSRS, lesson progress |
 | `lib/data/store.dart` | Local database and backup format |
+| `tool/make_audio.py` | Generates the missing clips with a local text-to-speech tool |
 | `tool/check_content.py` | Content rules; run it after every content change |
 
 ## Rules
@@ -28,6 +29,13 @@ previewing screens during development.
 - No accounts, no server, no analytics, no ads. The app has no internet permission; keep it so.
 - The display helper `glue()` inserts invisible characters. Never compare or store its result.
 - Release APKs are built by GitHub Actions only.
+
+## Audio
+
+- Every spoken text has one clip, made by `tool/make_audio.py`; the owner's text-to-speech setup is
+  outside the repo. The voice is synthetic and its model licence is in `assets/licenses/`.
+- Never use a voice cloned from, or of unclear relation to, a real person.
+- Speech recognition can't judge single syllables. A Korean speaker has to listen to those.
 
 ## Checks
 

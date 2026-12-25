@@ -21,6 +21,10 @@ void main() {
     yield LicenseEntryWithLineBreaks(const [
       'Napi Koreai',
     ], await rootBundle.loadString('LICENSE'));
+    // The bundled clips were generated with this model.
+    yield LicenseEntryWithLineBreaks(const [
+      'PulipTTS',
+    ], await rootBundle.loadString('assets/licenses/pulip-tts.txt'));
   });
   runApp(const App());
 }

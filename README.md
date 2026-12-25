@@ -32,4 +32,5 @@ flutter test
 
 - 코드: MIT. `assets/content`와 `assets/audio`의 레슨 콘텐츠는 권리를 유보합니다. 자세한 내용은 [LICENSE](LICENSE)에 있습니다.
 - 어휘 선정: 국립국어원 「한국어 학습용 어휘 목록」(2003), 공공누리 제1유형, <https://www.korean.go.kr>.
+- 음성: [PulipTTS](https://github.com/heavyrain39/PulipTTS)(Apache-2.0)로 만든 합성 음성입니다. 실존 인물의 목소리가 아닙니다.
 - 세종학당재단의 공식 자료가 아니며, 교재의 본문이나 단원 구성을 가져오지 않았습니다.

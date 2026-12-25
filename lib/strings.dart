@@ -116,7 +116,7 @@ abstract final class S {
       'A leckék koreai és magyar szövegét mesterséges intelligencia írta és ellenőrizte, magyar anyanyelvi lektor még nem látta. A koreai szöveget gépi hang olvassa fel. Ha valami furcsa, jelezd a zászló ikonnal!';
   static const sources = 'Források';
   static const sourcesBody =
-      'A szavak kiválasztásának alapja: 국립국어원 (Koreai Nyelv Nemzeti Intézete), „한국어 학습용 어휘 목록”, 2003, KOGL 1. típus (forrásmegjelöléssel szabadon felhasználható), korean.go.kr. A leckék szövege saját, nem hivatalos tananyag, és nem kapcsolódik a King Sejong Institute-hoz.';
+      'A szavak kiválasztásának alapja: 국립국어원 (Koreai Nyelv Nemzeti Intézete), „한국어 학습용 어휘 목록”, 2003, KOGL 1. típus (forrásmegjelöléssel szabadon felhasználható), korean.go.kr. A hangot a PulipTTS szintetikus hangmodell készítette (Apache-2.0). A leckék szövege saját, nem hivatalos tananyag, és nem kapcsolódik a King Sejong Institute-hoz.';
   static const licences = 'Nyílt forráskódú licencek';
   static String version(String v) => 'Verzió: $v';
 
